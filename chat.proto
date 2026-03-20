@@ -1,0 +1,49 @@
+syntax = "proto3";
+
+package chat;
+
+option java_package = "com.chat.grpc";
+option java_outer_classname = "ChatProto";
+
+message Request {
+    int64 timestamp = 1;
+    oneof operation {
+        LoginRequest login = 2;
+        CreateChannelRequest create_channel = 3;
+        ListChannelsRequest list_channels = 4;
+    }
+}
+
+message Response {
+    int64 timestamp = 1;
+    oneof operation {
+        LoginResponse login = 2;
+        CreateChannelResponse create_channel = 3;
+        ListChannelsResponse list_channels = 4;
+    }
+}
+
+message LoginRequest {
+    string username = 1;
+}
+
+message LoginResponse {
+    bool success = 1;
+    string error_message = 2;
+}
+
+message CreateChannelRequest {
+    string channel_name = 1;
+}
+
+message CreateChannelResponse {
+    bool success = 1;
+    string error_message = 2;
+}
+
+message ListChannelsRequest {
+}
+
+message ListChannelsResponse {
+    repeated string channels = 1;
+}

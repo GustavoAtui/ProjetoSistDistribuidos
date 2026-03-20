@@ -1,0 +1,13 @@
+FROM python:3.9-slim
+WORKDIR /app
+
+COPY requirements.txt .
+RUN pip install --no-cache-dir -r requirements.txt
+
+COPY chat.proto ./chat.proto
+RUN python -m grpc_tools.protoc -I/app --python_out=/app /app/chat.proto
+
+COPY server.py ./server.py
+
+ENV PYTHONUNBUFFERED=1
+CMD ["python", "server.py"]

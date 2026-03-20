@@ -1,0 +1,78 @@
+version: '3.8'
+
+services:
+  broker:
+    container_name: Broker
+    build:
+      context: .
+      dockerfile: Dockerfile_broker
+    ports:
+      - "8000:8000"
+    environment:
+      - SERVER1_HOST=server1
+      - SERVER1_PORT=5000
+      - SERVER2_HOST=server2
+      - SERVER2_PORT=5000
+    depends_on:
+      - server1
+      - server2
+    networks:
+      - chat_net
+
+  server1:
+    container_name: Server1
+    build:
+      context: .
+      dockerfile: Dockerfile_servidor
+    volumes:
+      - ./data/server1:/app/data
+    environment:
+      - DATA_DIR=/app/data
+    networks:
+      - chat_net
+
+  server2:
+    container_name: Server2
+    build:
+      context: .
+      dockerfile: Dockerfile_servidor
+    volumes:
+      - ./data/server2:/app/data
+    environment:
+      - DATA_DIR=/app/data
+    networks:
+      - chat_net
+
+  cliente_1:
+    container_name: Cliente1
+    build:
+      context: .
+      dockerfile: Dockerfile_cliente
+    environment:
+      - SERVER_HOST=broker
+      - SERVER_PORT=8000
+      - CLIENT_NAMES=Alice,Carlos
+      - CHANNEL_NAMES=Jogos,Eventos
+    depends_on:
+      - broker
+    networks:
+      - chat_net
+
+  cliente_2:
+    container_name: Cliente2
+    build:
+      context: .
+      dockerfile: Dockerfile_cliente
+    environment:
+      - SERVER_HOST=broker
+      - SERVER_PORT=8000
+      - CLIENT_NAMES=Julia
+      - CHANNEL_NAMES=Tecnologia
+    depends_on:
+      - broker
+    networks:
+      - chat_net
+
+networks:
+  chat_net:
+    driver: bridge
