@@ -8,7 +8,7 @@ Implementação da parte 1 de um sistema de chat distribuído. O ambiente virtua
 ## Escolhas Feitas
 
 **1. Linguagens:**
-- **Cliente (Java)**: Facilidade em build estático com Maven e ótima integração nativa via Sockets.
+- **Cliente (Java)**: Integração nativa via Sockets.
 - **Servidor e Broker (Python)**: Solução extremamente leve e rápida para processar binários no TCP e lidar simultaneamente com arquivos.
 
 **2. Serialização:**
