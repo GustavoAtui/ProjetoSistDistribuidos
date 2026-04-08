@@ -1,0 +1,2540 @@
+[
+    {
+        "channel": "Eventos",
+        "message": "Teste",
+        "sender": "Carlos",
+        "timestamp": 1775667028387
+    },
+    {
+        "channel": "Eventos",
+        "message": "Round-robin no broker",
+        "sender": "Carlos",
+        "timestamp": 1775667029434
+    },
+    {
+        "channel": "Eventos",
+        "message": "Boa noite",
+        "sender": "Carlos",
+        "timestamp": 1775667030477
+    },
+    {
+        "channel": "Eventos",
+        "message": "Teste",
+        "sender": "Carlos",
+        "timestamp": 1775667031521
+    },
+    {
+        "channel": "Eventos",
+        "message": "Mensagem automatica de teste",
+        "sender": "Carlos",
+        "timestamp": 1775667032563
+    },
+    {
+        "channel": "Eventos",
+        "message": "Ola, tudo bem?",
+        "sender": "Carlos",
+        "timestamp": 1775667033607
+    },
+    {
+        "channel": "Eventos",
+        "message": "Round-robin no broker",
+        "sender": "Carlos",
+        "timestamp": 1775667034648
+    },
+    {
+        "channel": "Eventos",
+        "message": "Mensagem",
+        "sender": "Carlos",
+        "timestamp": 1775667035690
+    },
+    {
+        "channel": "Eventos",
+        "message": "Alguem?",
+        "sender": "Carlos",
+        "timestamp": 1775667036733
+    },
+    {
+        "channel": "Eventos",
+        "message": "Alguem?",
+        "sender": "Carlos",
+        "timestamp": 1775667037777
+    },
+    {
+        "channel": "Eventos",
+        "message": "Alguem?",
+        "sender": "Carlos",
+        "timestamp": 1775667040821
+    },
+    {
+        "channel": "Eventos",
+        "message": "Round-robin no broker",
+        "sender": "Carlos",
+        "timestamp": 1775667041864
+    },
+    {
+        "channel": "Eventos",
+        "message": "Mensagem",
+        "sender": "Carlos",
+        "timestamp": 1775667042907
+    },
+    {
+        "channel": "Eventos",
+        "message": "Mensagem",
+        "sender": "Carlos",
+        "timestamp": 1775667043950
+    },
+    {
+        "channel": "Eventos",
+        "message": "Mensagem",
+        "sender": "Carlos",
+        "timestamp": 1775667044993
+    },
+    {
+        "channel": "Eventos",
+        "message": "Boa noite",
+        "sender": "Carlos",
+        "timestamp": 1775667046037
+    },
+    {
+        "channel": "Eventos",
+        "message": "Alguem?",
+        "sender": "Carlos",
+        "timestamp": 1775667047079
+    },
+    {
+        "channel": "Eventos",
+        "message": "Teste",
+        "sender": "Carlos",
+        "timestamp": 1775667048123
+    },
+    {
+        "channel": "Eventos",
+        "message": "Alguem?",
+        "sender": "Carlos",
+        "timestamp": 1775667049168
+    },
+    {
+        "channel": "Eventos",
+        "message": "Ola, tudo bem?",
+        "sender": "Carlos",
+        "timestamp": 1775667050212
+    },
+    {
+        "channel": "Canal_Carlos",
+        "message": "Teste",
+        "sender": "Carlos",
+        "timestamp": 1775667053256
+    },
+    {
+        "channel": "Canal_Carlos",
+        "message": "Mensagem",
+        "sender": "Carlos",
+        "timestamp": 1775667054299
+    },
+    {
+        "channel": "Canal_Carlos",
+        "message": "ZeroMQ funcionando",
+        "sender": "Carlos",
+        "timestamp": 1775667055343
+    },
+    {
+        "channel": "Canal_Carlos",
+        "message": "PubSub ativo",
+        "sender": "Carlos",
+        "timestamp": 1775667056388
+    },
+    {
+        "channel": "Canal_Carlos",
+        "message": "Mensagem",
+        "sender": "Carlos",
+        "timestamp": 1775667057431
+    },
+    {
+        "channel": "Canal_Carlos",
+        "message": "Mensagem",
+        "sender": "Carlos",
+        "timestamp": 1775667058475
+    },
+    {
+        "channel": "Canal_Carlos",
+        "message": "Ola, tudo bem?",
+        "sender": "Carlos",
+        "timestamp": 1775667059516
+    },
+    {
+        "channel": "Canal_Carlos",
+        "message": "Ola, tudo bem?",
+        "sender": "Carlos",
+        "timestamp": 1775667060558
+    },
+    {
+        "channel": "Canal_Carlos",
+        "message": "Ola, tudo bem?",
+        "sender": "Carlos",
+        "timestamp": 1775667061603
+    },
+    {
+        "channel": "Canal_Carlos",
+        "message": "Vamos jogar?",
+        "sender": "Carlos",
+        "timestamp": 1775667062645
+    },
+    {
+        "channel": "Canal_Carlos",
+        "message": "Mensagem automatica de teste",
+        "sender": "Carlos",
+        "timestamp": 1775667065689
+    },
+    {
+        "channel": "Canal_Carlos",
+        "message": "PubSub ativo",
+        "sender": "Carlos",
+        "timestamp": 1775667066731
+    },
+    {
+        "channel": "Canal_Carlos",
+        "message": "Ola, tudo bem?",
+        "sender": "Carlos",
+        "timestamp": 1775667067775
+    },
+    {
+        "channel": "Canal_Carlos",
+        "message": "ZeroMQ funcionando",
+        "sender": "Carlos",
+        "timestamp": 1775667068819
+    },
+    {
+        "channel": "Canal_Carlos",
+        "message": "Alguem?",
+        "sender": "Carlos",
+        "timestamp": 1775667069863
+    },
+    {
+        "channel": "Canal_Carlos",
+        "message": "Mensagem automatica de teste",
+        "sender": "Carlos",
+        "timestamp": 1775667070905
+    },
+    {
+        "channel": "Canal_Carlos",
+        "message": "Alguem?",
+        "sender": "Carlos",
+        "timestamp": 1775667071948
+    },
+    {
+        "channel": "Canal_Carlos",
+        "message": "Boa noite",
+        "sender": "Carlos",
+        "timestamp": 1775667072992
+    },
+    {
+        "channel": "Canal_Carlos",
+        "message": "Mensagem automatica de teste",
+        "sender": "Carlos",
+        "timestamp": 1775667074036
+    },
+    {
+        "channel": "Canal_Carlos",
+        "message": "ZeroMQ funcionando",
+        "sender": "Carlos",
+        "timestamp": 1775667075079
+    },
+    {
+        "channel": "Tecnologia",
+        "message": "Mensagem automatica de teste",
+        "sender": "Carlos",
+        "timestamp": 1775667078124
+    },
+    {
+        "channel": "Tecnologia",
+        "message": "Teste",
+        "sender": "Carlos",
+        "timestamp": 1775667079165
+    },
+    {
+        "channel": "Tecnologia",
+        "message": "Round-robin no broker",
+        "sender": "Carlos",
+        "timestamp": 1775667080210
+    },
+    {
+        "channel": "Tecnologia",
+        "message": "Round-robin no broker",
+        "sender": "Carlos",
+        "timestamp": 1775667081252
+    },
+    {
+        "channel": "Tecnologia",
+        "message": "Mensagem automatica de teste",
+        "sender": "Carlos",
+        "timestamp": 1775667082298
+    },
+    {
+        "channel": "Tecnologia",
+        "message": "Round-robin no broker",
+        "sender": "Carlos",
+        "timestamp": 1775667083344
+    },
+    {
+        "channel": "Tecnologia",
+        "message": "Round-robin no broker",
+        "sender": "Carlos",
+        "timestamp": 1775667084388
+    },
+    {
+        "channel": "Tecnologia",
+        "message": "Mensagem",
+        "sender": "Carlos",
+        "timestamp": 1775667085432
+    },
+    {
+        "channel": "Tecnologia",
+        "message": "Boa noite",
+        "sender": "Carlos",
+        "timestamp": 1775667086477
+    },
+    {
+        "channel": "Tecnologia",
+        "message": "ZeroMQ funcionando",
+        "sender": "Carlos",
+        "timestamp": 1775667087520
+    },
+    {
+        "channel": "Tecnologia",
+        "message": "ZeroMQ funcionando",
+        "sender": "Carlos",
+        "timestamp": 1775667090564
+    },
+    {
+        "channel": "Tecnologia",
+        "message": "Boa noite",
+        "sender": "Carlos",
+        "timestamp": 1775667091608
+    },
+    {
+        "channel": "Tecnologia",
+        "message": "Mensagem",
+        "sender": "Carlos",
+        "timestamp": 1775667092652
+    },
+    {
+        "channel": "Tecnologia",
+        "message": "Vamos jogar?",
+        "sender": "Carlos",
+        "timestamp": 1775667093696
+    },
+    {
+        "channel": "Tecnologia",
+        "message": "Mensagem",
+        "sender": "Carlos",
+        "timestamp": 1775667094742
+    },
+    {
+        "channel": "Tecnologia",
+        "message": "Round-robin no broker",
+        "sender": "Carlos",
+        "timestamp": 1775667095787
+    },
+    {
+        "channel": "Tecnologia",
+        "message": "Ola, tudo bem?",
+        "sender": "Carlos",
+        "timestamp": 1775667096831
+    },
+    {
+        "channel": "Tecnologia",
+        "message": "Round-robin no broker",
+        "sender": "Carlos",
+        "timestamp": 1775667097874
+    },
+    {
+        "channel": "Tecnologia",
+        "message": "PubSub ativo",
+        "sender": "Carlos",
+        "timestamp": 1775667098918
+    },
+    {
+        "channel": "Tecnologia",
+        "message": "Mensagem",
+        "sender": "Carlos",
+        "timestamp": 1775667099961
+    },
+    {
+        "channel": "Eventos",
+        "message": "PubSub ativo",
+        "sender": "Carlos",
+        "timestamp": 1775667103005
+    },
+    {
+        "channel": "Eventos",
+        "message": "Vamos jogar?",
+        "sender": "Carlos",
+        "timestamp": 1775667104049
+    },
+    {
+        "channel": "Eventos",
+        "message": "Mensagem automatica de teste",
+        "sender": "Carlos",
+        "timestamp": 1775667105094
+    },
+    {
+        "channel": "Eventos",
+        "message": "PubSub ativo",
+        "sender": "Carlos",
+        "timestamp": 1775667106139
+    },
+    {
+        "channel": "Eventos",
+        "message": "Alguem?",
+        "sender": "Carlos",
+        "timestamp": 1775667107182
+    },
+    {
+        "channel": "Eventos",
+        "message": "Teste",
+        "sender": "Carlos",
+        "timestamp": 1775667108228
+    },
+    {
+        "channel": "Eventos",
+        "message": "Alguem?",
+        "sender": "Carlos",
+        "timestamp": 1775667109273
+    },
+    {
+        "channel": "Eventos",
+        "message": "Mensagem",
+        "sender": "Carlos",
+        "timestamp": 1775667110318
+    },
+    {
+        "channel": "Eventos",
+        "message": "Round-robin no broker",
+        "sender": "Carlos",
+        "timestamp": 1775667111363
+    },
+    {
+        "channel": "Eventos",
+        "message": "ZeroMQ funcionando",
+        "sender": "Carlos",
+        "timestamp": 1775667112408
+    },
+    {
+        "channel": "Canal_Carlos",
+        "message": "Ola, tudo bem?",
+        "sender": "Carlos",
+        "timestamp": 1775667115453
+    },
+    {
+        "channel": "Canal_Carlos",
+        "message": "Boa noite",
+        "sender": "Carlos",
+        "timestamp": 1775667116497
+    },
+    {
+        "channel": "Canal_Carlos",
+        "message": "Round-robin no broker",
+        "sender": "Carlos",
+        "timestamp": 1775667117542
+    },
+    {
+        "channel": "Canal_Carlos",
+        "message": "PubSub ativo",
+        "sender": "Carlos",
+        "timestamp": 1775667118586
+    },
+    {
+        "channel": "Canal_Carlos",
+        "message": "Teste",
+        "sender": "Carlos",
+        "timestamp": 1775667119631
+    },
+    {
+        "channel": "Canal_Carlos",
+        "message": "Ola, tudo bem?",
+        "sender": "Carlos",
+        "timestamp": 1775667120675
+    },
+    {
+        "channel": "Canal_Carlos",
+        "message": "Mensagem automatica de teste",
+        "sender": "Carlos",
+        "timestamp": 1775667121720
+    },
+    {
+        "channel": "Canal_Carlos",
+        "message": "Mensagem automatica de teste",
+        "sender": "Carlos",
+        "timestamp": 1775667122765
+    },
+    {
+        "channel": "Canal_Carlos",
+        "message": "ZeroMQ funcionando",
+        "sender": "Carlos",
+        "timestamp": 1775667123808
+    },
+    {
+        "channel": "Canal_Carlos",
+        "message": "Boa noite",
+        "sender": "Carlos",
+        "timestamp": 1775667124852
+    },
+    {
+        "channel": "Tecnologia",
+        "message": "Ola, tudo bem?",
+        "sender": "Carlos",
+        "timestamp": 1775667127895
+    },
+    {
+        "channel": "Tecnologia",
+        "message": "Boa noite",
+        "sender": "Carlos",
+        "timestamp": 1775667128939
+    },
+    {
+        "channel": "Tecnologia",
+        "message": "ZeroMQ funcionando",
+        "sender": "Carlos",
+        "timestamp": 1775667129982
+    },
+    {
+        "channel": "Tecnologia",
+        "message": "PubSub ativo",
+        "sender": "Carlos",
+        "timestamp": 1775667131028
+    },
+    {
+        "channel": "Tecnologia",
+        "message": "PubSub ativo",
+        "sender": "Carlos",
+        "timestamp": 1775667132070
+    },
+    {
+        "channel": "Tecnologia",
+        "message": "Round-robin no broker",
+        "sender": "Carlos",
+        "timestamp": 1775667133115
+    },
+    {
+        "channel": "Tecnologia",
+        "message": "Mensagem automatica de teste",
+        "sender": "Carlos",
+        "timestamp": 1775667134160
+    },
+    {
+        "channel": "Tecnologia",
+        "message": "Vamos jogar?",
+        "sender": "Carlos",
+        "timestamp": 1775667135203
+    },
+    {
+        "channel": "Tecnologia",
+        "message": "Mensagem",
+        "sender": "Carlos",
+        "timestamp": 1775667136249
+    },
+    {
+        "channel": "Tecnologia",
+        "message": "Alguem?",
+        "sender": "Carlos",
+        "timestamp": 1775667137294
+    },
+    {
+        "channel": "Tecnologia",
+        "message": "Ola, tudo bem?",
+        "sender": "Carlos",
+        "timestamp": 1775667140337
+    },
+    {
+        "channel": "Tecnologia",
+        "message": "PubSub ativo",
+        "sender": "Carlos",
+        "timestamp": 1775667141380
+    },
+    {
+        "channel": "Tecnologia",
+        "message": "ZeroMQ funcionando",
+        "sender": "Carlos",
+        "timestamp": 1775667142424
+    },
+    {
+        "channel": "Tecnologia",
+        "message": "Mensagem",
+        "sender": "Carlos",
+        "timestamp": 1775667143470
+    },
+    {
+        "channel": "Tecnologia",
+        "message": "Round-robin no broker",
+        "sender": "Carlos",
+        "timestamp": 1775667144514
+    },
+    {
+        "channel": "Tecnologia",
+        "message": "Boa noite",
+        "sender": "Carlos",
+        "timestamp": 1775667145559
+    },
+    {
+        "channel": "Tecnologia",
+        "message": "ZeroMQ funcionando",
+        "sender": "Carlos",
+        "timestamp": 1775667146604
+    },
+    {
+        "channel": "Tecnologia",
+        "message": "Teste",
+        "sender": "Carlos",
+        "timestamp": 1775667147649
+    },
+    {
+        "channel": "Tecnologia",
+        "message": "Mensagem",
+        "sender": "Carlos",
+        "timestamp": 1775667148694
+    },
+    {
+        "channel": "Tecnologia",
+        "message": "Boa noite",
+        "sender": "Carlos",
+        "timestamp": 1775667149740
+    },
+    {
+        "channel": "Canal_Carlos",
+        "message": "Mensagem automatica de teste",
+        "sender": "Carlos",
+        "timestamp": 1775667152785
+    },
+    {
+        "channel": "Canal_Carlos",
+        "message": "Teste",
+        "sender": "Carlos",
+        "timestamp": 1775667153826
+    },
+    {
+        "channel": "Canal_Carlos",
+        "message": "Boa noite",
+        "sender": "Carlos",
+        "timestamp": 1775667154869
+    },
+    {
+        "channel": "Canal_Carlos",
+        "message": "Mensagem",
+        "sender": "Carlos",
+        "timestamp": 1775667155911
+    },
+    {
+        "channel": "Canal_Carlos",
+        "message": "PubSub ativo",
+        "sender": "Carlos",
+        "timestamp": 1775667156953
+    },
+    {
+        "channel": "Canal_Carlos",
+        "message": "Alguem?",
+        "sender": "Carlos",
+        "timestamp": 1775667157995
+    },
+    {
+        "channel": "Canal_Carlos",
+        "message": "Teste",
+        "sender": "Carlos",
+        "timestamp": 1775667159040
+    },
+    {
+        "channel": "Canal_Carlos",
+        "message": "Boa noite",
+        "sender": "Carlos",
+        "timestamp": 1775667160084
+    },
+    {
+        "channel": "Canal_Carlos",
+        "message": "ZeroMQ funcionando",
+        "sender": "Carlos",
+        "timestamp": 1775667161128
+    },
+    {
+        "channel": "Canal_Carlos",
+        "message": "Alguem?",
+        "sender": "Carlos",
+        "timestamp": 1775667162173
+    },
+    {
+        "channel": "Eventos",
+        "message": "Ola, tudo bem?",
+        "sender": "Carlos",
+        "timestamp": 1775667165218
+    },
+    {
+        "channel": "Eventos",
+        "message": "Mensagem automatica de teste",
+        "sender": "Carlos",
+        "timestamp": 1775667166262
+    },
+    {
+        "channel": "Eventos",
+        "message": "Round-robin no broker",
+        "sender": "Carlos",
+        "timestamp": 1775667167308
+    },
+    {
+        "channel": "Eventos",
+        "message": "Boa noite",
+        "sender": "Carlos",
+        "timestamp": 1775667168352
+    },
+    {
+        "channel": "Eventos",
+        "message": "Round-robin no broker",
+        "sender": "Carlos",
+        "timestamp": 1775667169396
+    },
+    {
+        "channel": "Eventos",
+        "message": "ZeroMQ funcionando",
+        "sender": "Carlos",
+        "timestamp": 1775667170441
+    },
+    {
+        "channel": "Eventos",
+        "message": "Round-robin no broker",
+        "sender": "Carlos",
+        "timestamp": 1775667171485
+    },
+    {
+        "channel": "Eventos",
+        "message": "Mensagem automatica de teste",
+        "sender": "Carlos",
+        "timestamp": 1775667172529
+    },
+    {
+        "channel": "Eventos",
+        "message": "Ola, tudo bem?",
+        "sender": "Carlos",
+        "timestamp": 1775667173575
+    },
+    {
+        "channel": "Eventos",
+        "message": "Mensagem",
+        "sender": "Carlos",
+        "timestamp": 1775667174621
+    },
+    {
+        "channel": "Canal_Carlos",
+        "message": "Vamos jogar?",
+        "sender": "Carlos",
+        "timestamp": 1775667177668
+    },
+    {
+        "channel": "Canal_Carlos",
+        "message": "Boa noite",
+        "sender": "Carlos",
+        "timestamp": 1775667178712
+    },
+    {
+        "channel": "Canal_Carlos",
+        "message": "Mensagem automatica de teste",
+        "sender": "Carlos",
+        "timestamp": 1775667179758
+    },
+    {
+        "channel": "Canal_Carlos",
+        "message": "PubSub ativo",
+        "sender": "Carlos",
+        "timestamp": 1775667180802
+    },
+    {
+        "channel": "Canal_Carlos",
+        "message": "Alguem?",
+        "sender": "Carlos",
+        "timestamp": 1775667181845
+    },
+    {
+        "channel": "Canal_Carlos",
+        "message": "Vamos jogar?",
+        "sender": "Carlos",
+        "timestamp": 1775667182887
+    },
+    {
+        "channel": "Canal_Carlos",
+        "message": "Round-robin no broker",
+        "sender": "Carlos",
+        "timestamp": 1775667183929
+    },
+    {
+        "channel": "Canal_Carlos",
+        "message": "Ola, tudo bem?",
+        "sender": "Carlos",
+        "timestamp": 1775667184974
+    },
+    {
+        "channel": "Canal_Carlos",
+        "message": "Boa noite",
+        "sender": "Carlos",
+        "timestamp": 1775667186016
+    },
+    {
+        "channel": "Canal_Carlos",
+        "message": "Mensagem",
+        "sender": "Carlos",
+        "timestamp": 1775667187063
+    },
+    {
+        "channel": "Tecnologia",
+        "message": "PubSub ativo",
+        "sender": "Carlos",
+        "timestamp": 1775667190108
+    },
+    {
+        "channel": "Tecnologia",
+        "message": "Ola, tudo bem?",
+        "sender": "Carlos",
+        "timestamp": 1775667191153
+    },
+    {
+        "channel": "Tecnologia",
+        "message": "Alguem?",
+        "sender": "Carlos",
+        "timestamp": 1775667192198
+    },
+    {
+        "channel": "Tecnologia",
+        "message": "Mensagem",
+        "sender": "Carlos",
+        "timestamp": 1775667193244
+    },
+    {
+        "channel": "Canal_Carlos",
+        "message": "PubSub ativo",
+        "sender": "Alice",
+        "timestamp": 1775667484344
+    },
+    {
+        "channel": "Canal_Carlos",
+        "message": "Round-robin no broker",
+        "sender": "Alice",
+        "timestamp": 1775667485401
+    },
+    {
+        "channel": "Canal_Carlos",
+        "message": "Teste",
+        "sender": "Alice",
+        "timestamp": 1775667486445
+    },
+    {
+        "channel": "Canal_Carlos",
+        "message": "Vamos jogar?",
+        "sender": "Alice",
+        "timestamp": 1775667487490
+    },
+    {
+        "channel": "Canal_Carlos",
+        "message": "Alguem?",
+        "sender": "Alice",
+        "timestamp": 1775667488537
+    },
+    {
+        "channel": "Canal_Carlos",
+        "message": "Mensagem",
+        "sender": "Alice",
+        "timestamp": 1775667489583
+    },
+    {
+        "channel": "Canal_Carlos",
+        "message": "Boa noite",
+        "sender": "Alice",
+        "timestamp": 1775667490628
+    },
+    {
+        "channel": "Canal_Carlos",
+        "message": "Ola, tudo bem?",
+        "sender": "Alice",
+        "timestamp": 1775667491675
+    },
+    {
+        "channel": "Canal_Carlos",
+        "message": "Mensagem",
+        "sender": "Alice",
+        "timestamp": 1775667492719
+    },
+    {
+        "channel": "Canal_Carlos",
+        "message": "PubSub ativo",
+        "sender": "Alice",
+        "timestamp": 1775667493764
+    },
+    {
+        "channel": "Canal_Alice",
+        "message": "Mensagem",
+        "sender": "Alice",
+        "timestamp": 1775667496810
+    },
+    {
+        "channel": "Canal_Alice",
+        "message": "Ola, tudo bem?",
+        "sender": "Alice",
+        "timestamp": 1775667497857
+    },
+    {
+        "channel": "Canal_Alice",
+        "message": "Mensagem de teste",
+        "sender": "Alice",
+        "timestamp": 1775667498902
+    },
+    {
+        "channel": "Canal_Alice",
+        "message": "Boa noite",
+        "sender": "Alice",
+        "timestamp": 1775667499949
+    },
+    {
+        "channel": "Canal_Alice",
+        "message": "Round-robin no broker",
+        "sender": "Alice",
+        "timestamp": 1775667500995
+    },
+    {
+        "channel": "Canal_Alice",
+        "message": "Teste",
+        "sender": "Alice",
+        "timestamp": 1775667502040
+    },
+    {
+        "channel": "Canal_Alice",
+        "message": "PubSub ativo",
+        "sender": "Alice",
+        "timestamp": 1775667503088
+    },
+    {
+        "channel": "Canal_Alice",
+        "message": "Mensagem de teste",
+        "sender": "Alice",
+        "timestamp": 1775667504135
+    },
+    {
+        "channel": "Canal_Alice",
+        "message": "Mensagem",
+        "sender": "Alice",
+        "timestamp": 1775667505180
+    },
+    {
+        "channel": "Canal_Alice",
+        "message": "Vamos jogar?",
+        "sender": "Alice",
+        "timestamp": 1775667506228
+    },
+    {
+        "channel": "Eventos",
+        "message": "Boa noite",
+        "sender": "Alice",
+        "timestamp": 1775667509272
+    },
+    {
+        "channel": "Eventos",
+        "message": "Ola, tudo bem?",
+        "sender": "Alice",
+        "timestamp": 1775667510316
+    },
+    {
+        "channel": "Eventos",
+        "message": "Alguem?",
+        "sender": "Alice",
+        "timestamp": 1775667511363
+    },
+    {
+        "channel": "Eventos",
+        "message": "Vamos jogar?",
+        "sender": "Alice",
+        "timestamp": 1775667512407
+    },
+    {
+        "channel": "Eventos",
+        "message": "Ola, tudo bem?",
+        "sender": "Alice",
+        "timestamp": 1775667513452
+    },
+    {
+        "channel": "Eventos",
+        "message": "Round-robin no broker",
+        "sender": "Alice",
+        "timestamp": 1775667514497
+    },
+    {
+        "channel": "Eventos",
+        "message": "Vamos jogar?",
+        "sender": "Alice",
+        "timestamp": 1775667515541
+    },
+    {
+        "channel": "Eventos",
+        "message": "Mensagem",
+        "sender": "Alice",
+        "timestamp": 1775667516587
+    },
+    {
+        "channel": "Eventos",
+        "message": "Round-robin no broker",
+        "sender": "Alice",
+        "timestamp": 1775667517631
+    },
+    {
+        "channel": "Eventos",
+        "message": "PubSub ativo",
+        "sender": "Alice",
+        "timestamp": 1775667518676
+    },
+    {
+        "channel": "Canal_Alice",
+        "message": "Ola, tudo bem?",
+        "sender": "Alice",
+        "timestamp": 1775667521719
+    },
+    {
+        "channel": "Canal_Alice",
+        "message": "Mensagem",
+        "sender": "Alice",
+        "timestamp": 1775667522764
+    },
+    {
+        "channel": "Canal_Alice",
+        "message": "Alguem?",
+        "sender": "Alice",
+        "timestamp": 1775667523809
+    },
+    {
+        "channel": "Canal_Alice",
+        "message": "Round-robin no broker",
+        "sender": "Alice",
+        "timestamp": 1775667524852
+    },
+    {
+        "channel": "Canal_Alice",
+        "message": "ZeroMQ funcionando",
+        "sender": "Alice",
+        "timestamp": 1775667525895
+    },
+    {
+        "channel": "Canal_Alice",
+        "message": "ZeroMQ funcionando",
+        "sender": "Alice",
+        "timestamp": 1775667526941
+    },
+    {
+        "channel": "Canal_Alice",
+        "message": "Mensagem de teste",
+        "sender": "Alice",
+        "timestamp": 1775667527984
+    },
+    {
+        "channel": "Canal_Alice",
+        "message": "Ola, tudo bem?",
+        "sender": "Alice",
+        "timestamp": 1775667529030
+    },
+    {
+        "channel": "Canal_Alice",
+        "message": "Round-robin no broker",
+        "sender": "Alice",
+        "timestamp": 1775667530075
+    },
+    {
+        "channel": "Canal_Alice",
+        "message": "Boa noite",
+        "sender": "Alice",
+        "timestamp": 1775667531118
+    },
+    {
+        "channel": "Canal_Carlos",
+        "message": "Ola, tudo bem?",
+        "sender": "Alice",
+        "timestamp": 1775667534162
+    },
+    {
+        "channel": "Canal_Carlos",
+        "message": "Ola, tudo bem?",
+        "sender": "Alice",
+        "timestamp": 1775667535206
+    },
+    {
+        "channel": "Canal_Carlos",
+        "message": "Teste",
+        "sender": "Alice",
+        "timestamp": 1775667536250
+    },
+    {
+        "channel": "Canal_Carlos",
+        "message": "Mensagem de teste",
+        "sender": "Alice",
+        "timestamp": 1775667537295
+    },
+    {
+        "channel": "Canal_Carlos",
+        "message": "Teste",
+        "sender": "Alice",
+        "timestamp": 1775667538340
+    },
+    {
+        "channel": "Canal_Carlos",
+        "message": "PubSub ativo",
+        "sender": "Alice",
+        "timestamp": 1775667539385
+    },
+    {
+        "channel": "Canal_Carlos",
+        "message": "Boa noite",
+        "sender": "Alice",
+        "timestamp": 1775667540429
+    },
+    {
+        "channel": "Canal_Carlos",
+        "message": "Alguem?",
+        "sender": "Alice",
+        "timestamp": 1775667541475
+    },
+    {
+        "channel": "Canal_Carlos",
+        "message": "Vamos jogar?",
+        "sender": "Alice",
+        "timestamp": 1775667542519
+    },
+    {
+        "channel": "Canal_Carlos",
+        "message": "Ola, tudo bem?",
+        "sender": "Alice",
+        "timestamp": 1775667543565
+    },
+    {
+        "channel": "Tecnologia",
+        "message": "Ola, tudo bem?",
+        "sender": "Alice",
+        "timestamp": 1775667546611
+    },
+    {
+        "channel": "Tecnologia",
+        "message": "Mensagem",
+        "sender": "Alice",
+        "timestamp": 1775667547656
+    },
+    {
+        "channel": "Tecnologia",
+        "message": "Teste",
+        "sender": "Alice",
+        "timestamp": 1775667548703
+    },
+    {
+        "channel": "Tecnologia",
+        "message": "ZeroMQ funcionando",
+        "sender": "Alice",
+        "timestamp": 1775667549749
+    },
+    {
+        "channel": "Tecnologia",
+        "message": "Vamos jogar?",
+        "sender": "Alice",
+        "timestamp": 1775667550795
+    },
+    {
+        "channel": "Tecnologia",
+        "message": "Vamos jogar?",
+        "sender": "Alice",
+        "timestamp": 1775667551842
+    },
+    {
+        "channel": "Tecnologia",
+        "message": "Round-robin no broker",
+        "sender": "Alice",
+        "timestamp": 1775667552888
+    },
+    {
+        "channel": "Tecnologia",
+        "message": "Vamos jogar?",
+        "sender": "Alice",
+        "timestamp": 1775667553935
+    },
+    {
+        "channel": "Tecnologia",
+        "message": "ZeroMQ funcionando",
+        "sender": "Alice",
+        "timestamp": 1775667554978
+    },
+    {
+        "channel": "Tecnologia",
+        "message": "Vamos jogar?",
+        "sender": "Alice",
+        "timestamp": 1775667556025
+    },
+    {
+        "channel": "Eventos",
+        "message": "Round-robin no broker",
+        "sender": "Alice",
+        "timestamp": 1775667559072
+    },
+    {
+        "channel": "Eventos",
+        "message": "ZeroMQ funcionando",
+        "sender": "Alice",
+        "timestamp": 1775667560116
+    },
+    {
+        "channel": "Eventos",
+        "message": "Round-robin no broker",
+        "sender": "Alice",
+        "timestamp": 1775667561163
+    },
+    {
+        "channel": "Eventos",
+        "message": "Mensagem de teste",
+        "sender": "Alice",
+        "timestamp": 1775667562210
+    },
+    {
+        "channel": "Eventos",
+        "message": "Mensagem",
+        "sender": "Alice",
+        "timestamp": 1775667563257
+    },
+    {
+        "channel": "Eventos",
+        "message": "ZeroMQ funcionando",
+        "sender": "Alice",
+        "timestamp": 1775667564302
+    },
+    {
+        "channel": "Eventos",
+        "message": "Vamos jogar?",
+        "sender": "Alice",
+        "timestamp": 1775667565346
+    },
+    {
+        "channel": "Eventos",
+        "message": "Alguem?",
+        "sender": "Alice",
+        "timestamp": 1775667566393
+    },
+    {
+        "channel": "Eventos",
+        "message": "Round-robin no broker",
+        "sender": "Alice",
+        "timestamp": 1775667567438
+    },
+    {
+        "channel": "Eventos",
+        "message": "Boa noite",
+        "sender": "Alice",
+        "timestamp": 1775667568485
+    },
+    {
+        "channel": "Eventos",
+        "message": "PubSub ativo",
+        "sender": "Alice",
+        "timestamp": 1775667571530
+    },
+    {
+        "channel": "Eventos",
+        "message": "Mensagem",
+        "sender": "Alice",
+        "timestamp": 1775667572576
+    },
+    {
+        "channel": "Eventos",
+        "message": "Mensagem",
+        "sender": "Alice",
+        "timestamp": 1775667573624
+    },
+    {
+        "channel": "Eventos",
+        "message": "Round-robin no broker",
+        "sender": "Alice",
+        "timestamp": 1775667574669
+    },
+    {
+        "channel": "Eventos",
+        "message": "Mensagem",
+        "sender": "Alice",
+        "timestamp": 1775667575715
+    },
+    {
+        "channel": "Eventos",
+        "message": "Mensagem de teste",
+        "sender": "Alice",
+        "timestamp": 1775667576762
+    },
+    {
+        "channel": "Eventos",
+        "message": "Teste",
+        "sender": "Alice",
+        "timestamp": 1775667577808
+    },
+    {
+        "channel": "Eventos",
+        "message": "Boa noite",
+        "sender": "Alice",
+        "timestamp": 1775667578855
+    },
+    {
+        "channel": "Eventos",
+        "message": "Round-robin no broker",
+        "sender": "Alice",
+        "timestamp": 1775667579901
+    },
+    {
+        "channel": "Eventos",
+        "message": "Teste",
+        "sender": "Alice",
+        "timestamp": 1775667580946
+    },
+    {
+        "channel": "Eventos",
+        "message": "Teste",
+        "sender": "Alice",
+        "timestamp": 1775667583993
+    },
+    {
+        "channel": "Eventos",
+        "message": "Vamos jogar?",
+        "sender": "Alice",
+        "timestamp": 1775667585038
+    },
+    {
+        "channel": "Eventos",
+        "message": "Mensagem de teste",
+        "sender": "Alice",
+        "timestamp": 1775667586085
+    },
+    {
+        "channel": "Eventos",
+        "message": "Mensagem de teste",
+        "sender": "Alice",
+        "timestamp": 1775667587128
+    },
+    {
+        "channel": "Eventos",
+        "message": "ZeroMQ funcionando",
+        "sender": "Alice",
+        "timestamp": 1775667588172
+    },
+    {
+        "channel": "Eventos",
+        "message": "Mensagem",
+        "sender": "Alice",
+        "timestamp": 1775667589218
+    },
+    {
+        "channel": "Eventos",
+        "message": "Alguem?",
+        "sender": "Alice",
+        "timestamp": 1775667590262
+    },
+    {
+        "channel": "Eventos",
+        "message": "Ola, tudo bem?",
+        "sender": "Alice",
+        "timestamp": 1775667591309
+    },
+    {
+        "channel": "Eventos",
+        "message": "Mensagem de teste",
+        "sender": "Alice",
+        "timestamp": 1775667592357
+    },
+    {
+        "channel": "Eventos",
+        "message": "Mensagem",
+        "sender": "Alice",
+        "timestamp": 1775667593404
+    },
+    {
+        "channel": "Canal_Carlos",
+        "message": "Teste",
+        "sender": "Alice",
+        "timestamp": 1775667596450
+    },
+    {
+        "channel": "Canal_Carlos",
+        "message": "Ola, tudo bem?",
+        "sender": "Alice",
+        "timestamp": 1775667597498
+    },
+    {
+        "channel": "Canal_Carlos",
+        "message": "Vamos jogar?",
+        "sender": "Alice",
+        "timestamp": 1775667598545
+    },
+    {
+        "channel": "Canal_Carlos",
+        "message": "Vamos jogar?",
+        "sender": "Alice",
+        "timestamp": 1775667599589
+    },
+    {
+        "channel": "Canal_Carlos",
+        "message": "Boa noite",
+        "sender": "Alice",
+        "timestamp": 1775667600632
+    },
+    {
+        "channel": "Canal_Carlos",
+        "message": "Round-robin no broker",
+        "sender": "Alice",
+        "timestamp": 1775667601678
+    },
+    {
+        "channel": "Canal_Carlos",
+        "message": "Vamos jogar?",
+        "sender": "Alice",
+        "timestamp": 1775667602723
+    },
+    {
+        "channel": "Canal_Carlos",
+        "message": "Boa noite",
+        "sender": "Alice",
+        "timestamp": 1775667603771
+    },
+    {
+        "channel": "Canal_Carlos",
+        "message": "Alguem?",
+        "sender": "Alice",
+        "timestamp": 1775667604818
+    },
+    {
+        "channel": "Canal_Carlos",
+        "message": "Vamos jogar?",
+        "sender": "Alice",
+        "timestamp": 1775667605862
+    },
+    {
+        "channel": "Canal_Alice",
+        "message": "ZeroMQ funcionando",
+        "sender": "Alice",
+        "timestamp": 1775667608909
+    },
+    {
+        "channel": "Canal_Alice",
+        "message": "ZeroMQ funcionando",
+        "sender": "Alice",
+        "timestamp": 1775667609955
+    },
+    {
+        "channel": "Canal_Alice",
+        "message": "ZeroMQ funcionando",
+        "sender": "Alice",
+        "timestamp": 1775667611001
+    },
+    {
+        "channel": "Canal_Alice",
+        "message": "ZeroMQ funcionando",
+        "sender": "Alice",
+        "timestamp": 1775667612048
+    },
+    {
+        "channel": "Canal_Alice",
+        "message": "Mensagem de teste",
+        "sender": "Alice",
+        "timestamp": 1775667613094
+    },
+    {
+        "channel": "Canal_Alice",
+        "message": "ZeroMQ funcionando",
+        "sender": "Alice",
+        "timestamp": 1775667614142
+    },
+    {
+        "channel": "Canal_Alice",
+        "message": "ZeroMQ funcionando",
+        "sender": "Alice",
+        "timestamp": 1775667615191
+    },
+    {
+        "channel": "Canal_Alice",
+        "message": "Boa noite",
+        "sender": "Alice",
+        "timestamp": 1775667616236
+    },
+    {
+        "channel": "Canal_Alice",
+        "message": "Alguem?",
+        "sender": "Alice",
+        "timestamp": 1775667617280
+    },
+    {
+        "channel": "Canal_Alice",
+        "message": "Teste",
+        "sender": "Alice",
+        "timestamp": 1775667618325
+    },
+    {
+        "channel": "Eventos",
+        "message": "Ola, tudo bem?",
+        "sender": "Alice",
+        "timestamp": 1775667621372
+    },
+    {
+        "channel": "Eventos",
+        "message": "ZeroMQ funcionando",
+        "sender": "Alice",
+        "timestamp": 1775667622419
+    },
+    {
+        "channel": "Eventos",
+        "message": "PubSub ativo",
+        "sender": "Alice",
+        "timestamp": 1775667623465
+    },
+    {
+        "channel": "Eventos",
+        "message": "Teste",
+        "sender": "Alice",
+        "timestamp": 1775667624513
+    },
+    {
+        "channel": "Eventos",
+        "message": "Alguem?",
+        "sender": "Alice",
+        "timestamp": 1775667625557
+    },
+    {
+        "channel": "Eventos",
+        "message": "Mensagem",
+        "sender": "Alice",
+        "timestamp": 1775667626604
+    },
+    {
+        "channel": "Eventos",
+        "message": "PubSub ativo",
+        "sender": "Alice",
+        "timestamp": 1775667627651
+    },
+    {
+        "channel": "Eventos",
+        "message": "Boa noite",
+        "sender": "Alice",
+        "timestamp": 1775667628698
+    },
+    {
+        "channel": "Eventos",
+        "message": "Mensagem",
+        "sender": "Alice",
+        "timestamp": 1775667629744
+    },
+    {
+        "channel": "Eventos",
+        "message": "PubSub ativo",
+        "sender": "Alice",
+        "timestamp": 1775667630788
+    },
+    {
+        "channel": "Tecnologia",
+        "message": "Boa noite",
+        "sender": "Alice",
+        "timestamp": 1775667633836
+    },
+    {
+        "channel": "Tecnologia",
+        "message": "Mensagem de teste",
+        "sender": "Alice",
+        "timestamp": 1775667634897
+    },
+    {
+        "channel": "Tecnologia",
+        "message": "Teste",
+        "sender": "Alice",
+        "timestamp": 1775667635944
+    },
+    {
+        "channel": "Tecnologia",
+        "message": "ZeroMQ funcionando",
+        "sender": "Alice",
+        "timestamp": 1775667636989
+    },
+    {
+        "channel": "Tecnologia",
+        "message": "Mensagem",
+        "sender": "Alice",
+        "timestamp": 1775667638036
+    },
+    {
+        "channel": "Tecnologia",
+        "message": "Teste",
+        "sender": "Alice",
+        "timestamp": 1775667639084
+    },
+    {
+        "channel": "Tecnologia",
+        "message": "PubSub ativo",
+        "sender": "Alice",
+        "timestamp": 1775667640131
+    },
+    {
+        "channel": "Tecnologia",
+        "message": "Alguem?",
+        "sender": "Alice",
+        "timestamp": 1775667641177
+    },
+    {
+        "channel": "Tecnologia",
+        "message": "PubSub ativo",
+        "sender": "Alice",
+        "timestamp": 1775667642224
+    },
+    {
+        "channel": "Tecnologia",
+        "message": "Teste",
+        "sender": "Alice",
+        "timestamp": 1775667643272
+    },
+    {
+        "channel": "Tecnologia",
+        "message": "Teste",
+        "sender": "Alice",
+        "timestamp": 1775667646317
+    },
+    {
+        "channel": "Tecnologia",
+        "message": "Round-robin no broker",
+        "sender": "Alice",
+        "timestamp": 1775667647364
+    },
+    {
+        "channel": "Tecnologia",
+        "message": "Round-robin no broker",
+        "sender": "Alice",
+        "timestamp": 1775667648410
+    },
+    {
+        "channel": "Tecnologia",
+        "message": "Mensagem",
+        "sender": "Alice",
+        "timestamp": 1775667649457
+    },
+    {
+        "channel": "Tecnologia",
+        "message": "PubSub ativo",
+        "sender": "Alice",
+        "timestamp": 1775667650504
+    },
+    {
+        "channel": "Tecnologia",
+        "message": "Round-robin no broker",
+        "sender": "Alice",
+        "timestamp": 1775667651551
+    },
+    {
+        "channel": "Tecnologia",
+        "message": "Teste",
+        "sender": "Alice",
+        "timestamp": 1775667652599
+    },
+    {
+        "channel": "Tecnologia",
+        "message": "Teste",
+        "sender": "Alice",
+        "timestamp": 1775667653646
+    },
+    {
+        "channel": "Tecnologia",
+        "message": "ZeroMQ funcionando",
+        "sender": "Alice",
+        "timestamp": 1775667654693
+    },
+    {
+        "channel": "Tecnologia",
+        "message": "PubSub ativo",
+        "sender": "Alice",
+        "timestamp": 1775667655737
+    },
+    {
+        "channel": "Tecnologia",
+        "message": "PubSub ativo",
+        "sender": "Alice",
+        "timestamp": 1775667658786
+    },
+    {
+        "channel": "Tecnologia",
+        "message": "Teste",
+        "sender": "Alice",
+        "timestamp": 1775667659835
+    },
+    {
+        "channel": "Tecnologia",
+        "message": "Mensagem",
+        "sender": "Alice",
+        "timestamp": 1775667660879
+    },
+    {
+        "channel": "Tecnologia",
+        "message": "Round-robin no broker",
+        "sender": "Alice",
+        "timestamp": 1775667661926
+    },
+    {
+        "channel": "Tecnologia",
+        "message": "Mensagem",
+        "sender": "Alice",
+        "timestamp": 1775667662972
+    },
+    {
+        "channel": "Tecnologia",
+        "message": "Mensagem de teste",
+        "sender": "Alice",
+        "timestamp": 1775667664019
+    },
+    {
+        "channel": "Tecnologia",
+        "message": "ZeroMQ funcionando",
+        "sender": "Alice",
+        "timestamp": 1775667665064
+    },
+    {
+        "channel": "Tecnologia",
+        "message": "Mensagem",
+        "sender": "Alice",
+        "timestamp": 1775667666110
+    },
+    {
+        "channel": "Tecnologia",
+        "message": "ZeroMQ funcionando",
+        "sender": "Alice",
+        "timestamp": 1775667667157
+    },
+    {
+        "channel": "Tecnologia",
+        "message": "Alguem?",
+        "sender": "Alice",
+        "timestamp": 1775667668202
+    },
+    {
+        "channel": "Canal_Alice",
+        "message": "Boa noite",
+        "sender": "Alice",
+        "timestamp": 1775667671252
+    },
+    {
+        "channel": "Canal_Alice",
+        "message": "Boa noite",
+        "sender": "Alice",
+        "timestamp": 1775667672298
+    },
+    {
+        "channel": "Canal_Alice",
+        "message": "PubSub ativo",
+        "sender": "Alice",
+        "timestamp": 1775667673346
+    },
+    {
+        "channel": "Canal_Alice",
+        "message": "Vamos jogar?",
+        "sender": "Alice",
+        "timestamp": 1775667674394
+    },
+    {
+        "channel": "Canal_Alice",
+        "message": "PubSub ativo",
+        "sender": "Alice",
+        "timestamp": 1775667675441
+    },
+    {
+        "channel": "Canal_Alice",
+        "message": "Mensagem de teste",
+        "sender": "Alice",
+        "timestamp": 1775667676489
+    },
+    {
+        "channel": "Canal_Alice",
+        "message": "Teste",
+        "sender": "Alice",
+        "timestamp": 1775667677536
+    },
+    {
+        "channel": "Canal_Alice",
+        "message": "Round-robin no broker",
+        "sender": "Alice",
+        "timestamp": 1775667678582
+    },
+    {
+        "channel": "Canal_Alice",
+        "message": "Teste",
+        "sender": "Alice",
+        "timestamp": 1775667679629
+    },
+    {
+        "channel": "Canal_Alice",
+        "message": "Ola, tudo bem?",
+        "sender": "Alice",
+        "timestamp": 1775667680677
+    },
+    {
+        "channel": "Canal_Alice",
+        "message": "ZeroMQ funcionando",
+        "sender": "Alice",
+        "timestamp": 1775667683726
+    },
+    {
+        "channel": "Canal_Alice",
+        "message": "Round-robin no broker",
+        "sender": "Alice",
+        "timestamp": 1775667684773
+    },
+    {
+        "channel": "Canal_Alice",
+        "message": "Boa noite",
+        "sender": "Alice",
+        "timestamp": 1775667685819
+    },
+    {
+        "channel": "Canal_Alice",
+        "message": "Boa noite",
+        "sender": "Alice",
+        "timestamp": 1775667686867
+    },
+    {
+        "channel": "Canal_Alice",
+        "message": "PubSub ativo",
+        "sender": "Alice",
+        "timestamp": 1775667687915
+    },
+    {
+        "channel": "Canal_Alice",
+        "message": "PubSub ativo",
+        "sender": "Alice",
+        "timestamp": 1775667688963
+    },
+    {
+        "channel": "Canal_Alice",
+        "message": "Vamos jogar?",
+        "sender": "Alice",
+        "timestamp": 1775667690011
+    },
+    {
+        "channel": "Canal_Alice",
+        "message": "PubSub ativo",
+        "sender": "Alice",
+        "timestamp": 1775667691056
+    },
+    {
+        "channel": "Canal_Alice",
+        "message": "Mensagem de teste",
+        "sender": "Alice",
+        "timestamp": 1775667692103
+    },
+    {
+        "channel": "Canal_Alice",
+        "message": "Vamos jogar?",
+        "sender": "Alice",
+        "timestamp": 1775667693151
+    },
+    {
+        "channel": "Canal_Carlos",
+        "message": "Mensagem",
+        "sender": "Alice",
+        "timestamp": 1775667696197
+    },
+    {
+        "channel": "Canal_Carlos",
+        "message": "Alguem?",
+        "sender": "Alice",
+        "timestamp": 1775667697245
+    },
+    {
+        "channel": "Canal_Carlos",
+        "message": "Boa noite",
+        "sender": "Alice",
+        "timestamp": 1775667698293
+    },
+    {
+        "channel": "Canal_Carlos",
+        "message": "ZeroMQ funcionando",
+        "sender": "Alice",
+        "timestamp": 1775667699341
+    },
+    {
+        "channel": "Canal_Carlos",
+        "message": "Vamos jogar?",
+        "sender": "Alice",
+        "timestamp": 1775667700387
+    },
+    {
+        "channel": "Canal_Carlos",
+        "message": "ZeroMQ funcionando",
+        "sender": "Alice",
+        "timestamp": 1775667701432
+    },
+    {
+        "channel": "Canal_Carlos",
+        "message": "Round-robin no broker",
+        "sender": "Alice",
+        "timestamp": 1775667702478
+    },
+    {
+        "channel": "Canal_Carlos",
+        "message": "Round-robin no broker",
+        "sender": "Alice",
+        "timestamp": 1775667703523
+    },
+    {
+        "channel": "Canal_Carlos",
+        "message": "Teste",
+        "sender": "Alice",
+        "timestamp": 1775667704568
+    },
+    {
+        "channel": "Canal_Carlos",
+        "message": "Boa noite",
+        "sender": "Alice",
+        "timestamp": 1775667705614
+    },
+    {
+        "channel": "Canal_Carlos",
+        "message": "Ola, tudo bem?",
+        "sender": "Alice",
+        "timestamp": 1775667708662
+    },
+    {
+        "channel": "Canal_Carlos",
+        "message": "Mensagem",
+        "sender": "Alice",
+        "timestamp": 1775667709710
+    },
+    {
+        "channel": "Canal_Carlos",
+        "message": "Mensagem",
+        "sender": "Alice",
+        "timestamp": 1775667710755
+    },
+    {
+        "channel": "Canal_Carlos",
+        "message": "Round-robin no broker",
+        "sender": "Alice",
+        "timestamp": 1775667711803
+    },
+    {
+        "channel": "Canal_Carlos",
+        "message": "PubSub ativo",
+        "sender": "Alice",
+        "timestamp": 1775667712852
+    },
+    {
+        "channel": "Canal_Carlos",
+        "message": "Teste",
+        "sender": "Alice",
+        "timestamp": 1775667713900
+    },
+    {
+        "channel": "Canal_Carlos",
+        "message": "PubSub ativo",
+        "sender": "Alice",
+        "timestamp": 1775667714948
+    },
+    {
+        "channel": "Canal_Carlos",
+        "message": "Alguem?",
+        "sender": "Alice",
+        "timestamp": 1775667715996
+    },
+    {
+        "channel": "Canal_Carlos",
+        "message": "PubSub ativo",
+        "sender": "Alice",
+        "timestamp": 1775667717045
+    },
+    {
+        "channel": "Canal_Carlos",
+        "message": "Round-robin no broker",
+        "sender": "Alice",
+        "timestamp": 1775667718093
+    },
+    {
+        "channel": "Tecnologia",
+        "message": "Round-robin no broker",
+        "sender": "Alice",
+        "timestamp": 1775667721137
+    },
+    {
+        "channel": "Tecnologia",
+        "message": "Vamos jogar?",
+        "sender": "Alice",
+        "timestamp": 1775667722185
+    },
+    {
+        "channel": "Tecnologia",
+        "message": "Boa noite",
+        "sender": "Alice",
+        "timestamp": 1775667723234
+    },
+    {
+        "channel": "Tecnologia",
+        "message": "Teste",
+        "sender": "Alice",
+        "timestamp": 1775667724282
+    },
+    {
+        "channel": "Tecnologia",
+        "message": "Round-robin no broker",
+        "sender": "Alice",
+        "timestamp": 1775667725329
+    },
+    {
+        "channel": "Tecnologia",
+        "message": "PubSub ativo",
+        "sender": "Alice",
+        "timestamp": 1775667726375
+    },
+    {
+        "channel": "Tecnologia",
+        "message": "Round-robin no broker",
+        "sender": "Alice",
+        "timestamp": 1775667727422
+    },
+    {
+        "channel": "Tecnologia",
+        "message": "PubSub ativo",
+        "sender": "Alice",
+        "timestamp": 1775667728469
+    },
+    {
+        "channel": "Tecnologia",
+        "message": "PubSub ativo",
+        "sender": "Alice",
+        "timestamp": 1775667729516
+    },
+    {
+        "channel": "Tecnologia",
+        "message": "Ola, tudo bem?",
+        "sender": "Alice",
+        "timestamp": 1775667730564
+    },
+    {
+        "channel": "Canal_Alice",
+        "message": "Teste",
+        "sender": "Alice",
+        "timestamp": 1775667733611
+    },
+    {
+        "channel": "Canal_Alice",
+        "message": "PubSub ativo",
+        "sender": "Alice",
+        "timestamp": 1775667734659
+    },
+    {
+        "channel": "Canal_Alice",
+        "message": "Teste",
+        "sender": "Alice",
+        "timestamp": 1775667735706
+    },
+    {
+        "channel": "Canal_Alice",
+        "message": "Mensagem",
+        "sender": "Alice",
+        "timestamp": 1775667736752
+    },
+    {
+        "channel": "Canal_Alice",
+        "message": "Mensagem",
+        "sender": "Alice",
+        "timestamp": 1775667737799
+    },
+    {
+        "channel": "Canal_Alice",
+        "message": "Ola, tudo bem?",
+        "sender": "Alice",
+        "timestamp": 1775667738844
+    },
+    {
+        "channel": "Canal_Alice",
+        "message": "Mensagem",
+        "sender": "Alice",
+        "timestamp": 1775667739891
+    },
+    {
+        "channel": "Canal_Alice",
+        "message": "ZeroMQ funcionando",
+        "sender": "Alice",
+        "timestamp": 1775667740938
+    },
+    {
+        "channel": "Canal_Alice",
+        "message": "Boa noite",
+        "sender": "Alice",
+        "timestamp": 1775667741986
+    },
+    {
+        "channel": "Canal_Alice",
+        "message": "Alguem?",
+        "sender": "Alice",
+        "timestamp": 1775667743033
+    },
+    {
+        "channel": "Canal_Carlos",
+        "message": "Vamos jogar?",
+        "sender": "Alice",
+        "timestamp": 1775667746083
+    },
+    {
+        "channel": "Canal_Carlos",
+        "message": "Boa noite",
+        "sender": "Alice",
+        "timestamp": 1775667747131
+    },
+    {
+        "channel": "Canal_Carlos",
+        "message": "Round-robin no broker",
+        "sender": "Alice",
+        "timestamp": 1775667748176
+    },
+    {
+        "channel": "Canal_Carlos",
+        "message": "Teste",
+        "sender": "Alice",
+        "timestamp": 1775667749223
+    },
+    {
+        "channel": "Canal_Carlos",
+        "message": "Mensagem de teste",
+        "sender": "Alice",
+        "timestamp": 1775667750270
+    },
+    {
+        "channel": "Canal_Carlos",
+        "message": "Boa noite",
+        "sender": "Alice",
+        "timestamp": 1775667751317
+    },
+    {
+        "channel": "Canal_Carlos",
+        "message": "Round-robin no broker",
+        "sender": "Alice",
+        "timestamp": 1775667752365
+    },
+    {
+        "channel": "Canal_Carlos",
+        "message": "Boa noite",
+        "sender": "Alice",
+        "timestamp": 1775667753413
+    },
+    {
+        "channel": "Canal_Carlos",
+        "message": "ZeroMQ funcionando",
+        "sender": "Alice",
+        "timestamp": 1775667754462
+    },
+    {
+        "channel": "Canal_Carlos",
+        "message": "PubSub ativo",
+        "sender": "Alice",
+        "timestamp": 1775667755511
+    },
+    {
+        "channel": "Canal_Alice",
+        "message": "Round-robin no broker",
+        "sender": "Alice",
+        "timestamp": 1775667758555
+    },
+    {
+        "channel": "Canal_Alice",
+        "message": "Teste",
+        "sender": "Alice",
+        "timestamp": 1775667759601
+    },
+    {
+        "channel": "Canal_Alice",
+        "message": "PubSub ativo",
+        "sender": "Alice",
+        "timestamp": 1775667760650
+    },
+    {
+        "channel": "Canal_Alice",
+        "message": "Ola, tudo bem?",
+        "sender": "Alice",
+        "timestamp": 1775667761694
+    },
+    {
+        "channel": "Canal_Alice",
+        "message": "Mensagem",
+        "sender": "Alice",
+        "timestamp": 1775667762742
+    },
+    {
+        "channel": "Canal_Alice",
+        "message": "PubSub ativo",
+        "sender": "Alice",
+        "timestamp": 1775667763789
+    },
+    {
+        "channel": "Canal_Alice",
+        "message": "PubSub ativo",
+        "sender": "Alice",
+        "timestamp": 1775667764837
+    },
+    {
+        "channel": "Canal_Alice",
+        "message": "Alguem?",
+        "sender": "Alice",
+        "timestamp": 1775667765888
+    },
+    {
+        "channel": "Canal_Alice",
+        "message": "Mensagem de teste",
+        "sender": "Alice",
+        "timestamp": 1775667766935
+    },
+    {
+        "channel": "Canal_Alice",
+        "message": "Boa noite",
+        "sender": "Alice",
+        "timestamp": 1775667767985
+    },
+    {
+        "channel": "Eventos",
+        "message": "Teste",
+        "sender": "Alice",
+        "timestamp": 1775667771033
+    },
+    {
+        "channel": "Eventos",
+        "message": "Teste",
+        "sender": "Alice",
+        "timestamp": 1775667772081
+    },
+    {
+        "channel": "Eventos",
+        "message": "Mensagem de teste",
+        "sender": "Alice",
+        "timestamp": 1775667773128
+    },
+    {
+        "channel": "Eventos",
+        "message": "Round-robin no broker",
+        "sender": "Alice",
+        "timestamp": 1775667774176
+    },
+    {
+        "channel": "Eventos",
+        "message": "Vamos jogar?",
+        "sender": "Alice",
+        "timestamp": 1775667775224
+    },
+    {
+        "channel": "Eventos",
+        "message": "Teste",
+        "sender": "Alice",
+        "timestamp": 1775667776274
+    },
+    {
+        "channel": "Eventos",
+        "message": "Alguem?",
+        "sender": "Alice",
+        "timestamp": 1775667777323
+    },
+    {
+        "channel": "Eventos",
+        "message": "Boa noite",
+        "sender": "Alice",
+        "timestamp": 1775667778369
+    },
+    {
+        "channel": "Eventos",
+        "message": "Vamos jogar?",
+        "sender": "Alice",
+        "timestamp": 1775667779418
+    },
+    {
+        "channel": "Eventos",
+        "message": "ZeroMQ funcionando",
+        "sender": "Alice",
+        "timestamp": 1775667780466
+    },
+    {
+        "channel": "Tecnologia",
+        "message": "Round-robin no broker",
+        "sender": "Alice",
+        "timestamp": 1775667783512
+    },
+    {
+        "channel": "Tecnologia",
+        "message": "ZeroMQ funcionando",
+        "sender": "Alice",
+        "timestamp": 1775667784560
+    },
+    {
+        "channel": "Tecnologia",
+        "message": "Ola, tudo bem?",
+        "sender": "Alice",
+        "timestamp": 1775667785607
+    },
+    {
+        "channel": "Tecnologia",
+        "message": "Teste",
+        "sender": "Alice",
+        "timestamp": 1775667786655
+    },
+    {
+        "channel": "Tecnologia",
+        "message": "Round-robin no broker",
+        "sender": "Alice",
+        "timestamp": 1775667787702
+    },
+    {
+        "channel": "Tecnologia",
+        "message": "ZeroMQ funcionando",
+        "sender": "Alice",
+        "timestamp": 1775667788749
+    },
+    {
+        "channel": "Tecnologia",
+        "message": "Vamos jogar?",
+        "sender": "Alice",
+        "timestamp": 1775667789796
+    },
+    {
+        "channel": "Tecnologia",
+        "message": "ZeroMQ funcionando",
+        "sender": "Alice",
+        "timestamp": 1775667790844
+    },
+    {
+        "channel": "Tecnologia",
+        "message": "Mensagem de teste",
+        "sender": "Alice",
+        "timestamp": 1775667791889
+    },
+    {
+        "channel": "Tecnologia",
+        "message": "Ola, tudo bem?",
+        "sender": "Alice",
+        "timestamp": 1775667792936
+    },
+    {
+        "channel": "Tecnologia",
+        "message": "Vamos jogar?",
+        "sender": "Alice",
+        "timestamp": 1775667795984
+    },
+    {
+        "channel": "Tecnologia",
+        "message": "Mensagem",
+        "sender": "Alice",
+        "timestamp": 1775667797028
+    },
+    {
+        "channel": "Tecnologia",
+        "message": "Alguem?",
+        "sender": "Alice",
+        "timestamp": 1775667798076
+    },
+    {
+        "channel": "Tecnologia",
+        "message": "Vamos jogar?",
+        "sender": "Alice",
+        "timestamp": 1775667799125
+    },
+    {
+        "channel": "Tecnologia",
+        "message": "ZeroMQ funcionando",
+        "sender": "Alice",
+        "timestamp": 1775667800173
+    },
+    {
+        "channel": "Tecnologia",
+        "message": "Vamos jogar?",
+        "sender": "Alice",
+        "timestamp": 1775667801219
+    },
+    {
+        "channel": "Tecnologia",
+        "message": "Round-robin no broker",
+        "sender": "Alice",
+        "timestamp": 1775667802266
+    },
+    {
+        "channel": "Tecnologia",
+        "message": "Round-robin no broker",
+        "sender": "Alice",
+        "timestamp": 1775667803314
+    },
+    {
+        "channel": "Tecnologia",
+        "message": "Vamos jogar?",
+        "sender": "Alice",
+        "timestamp": 1775667804361
+    },
+    {
+        "channel": "Tecnologia",
+        "message": "Mensagem",
+        "sender": "Alice",
+        "timestamp": 1775667805407
+    },
+    {
+        "channel": "Tecnologia",
+        "message": "Ola, tudo bem?",
+        "sender": "Alice",
+        "timestamp": 1775667808453
+    },
+    {
+        "channel": "Tecnologia",
+        "message": "Alguem?",
+        "sender": "Alice",
+        "timestamp": 1775667809498
+    },
+    {
+        "channel": "Tecnologia",
+        "message": "Alguem?",
+        "sender": "Alice",
+        "timestamp": 1775667810545
+    },
+    {
+        "channel": "Tecnologia",
+        "message": "PubSub ativo",
+        "sender": "Alice",
+        "timestamp": 1775667811590
+    },
+    {
+        "channel": "Tecnologia",
+        "message": "Boa noite",
+        "sender": "Alice",
+        "timestamp": 1775667812638
+    },
+    {
+        "channel": "Tecnologia",
+        "message": "Teste",
+        "sender": "Alice",
+        "timestamp": 1775667813688
+    },
+    {
+        "channel": "Tecnologia",
+        "message": "Vamos jogar?",
+        "sender": "Alice",
+        "timestamp": 1775667814733
+    },
+    {
+        "channel": "Tecnologia",
+        "message": "PubSub ativo",
+        "sender": "Alice",
+        "timestamp": 1775667815781
+    },
+    {
+        "channel": "Tecnologia",
+        "message": "Teste",
+        "sender": "Alice",
+        "timestamp": 1775667816829
+    },
+    {
+        "channel": "Tecnologia",
+        "message": "Vamos jogar?",
+        "sender": "Alice",
+        "timestamp": 1775667817877
+    },
+    {
+        "channel": "Tecnologia",
+        "message": "ZeroMQ funcionando",
+        "sender": "Alice",
+        "timestamp": 1775667820925
+    },
+    {
+        "channel": "Tecnologia",
+        "message": "Round-robin no broker",
+        "sender": "Alice",
+        "timestamp": 1775667821971
+    },
+    {
+        "channel": "Tecnologia",
+        "message": "PubSub ativo",
+        "sender": "Alice",
+        "timestamp": 1775667823018
+    },
+    {
+        "channel": "Tecnologia",
+        "message": "Vamos jogar?",
+        "sender": "Alice",
+        "timestamp": 1775667824066
+    },
+    {
+        "channel": "Tecnologia",
+        "message": "Vamos jogar?",
+        "sender": "Alice",
+        "timestamp": 1775667825115
+    },
+    {
+        "channel": "Tecnologia",
+        "message": "Round-robin no broker",
+        "sender": "Alice",
+        "timestamp": 1775667826162
+    },
+    {
+        "channel": "Tecnologia",
+        "message": "Alguem?",
+        "sender": "Alice",
+        "timestamp": 1775667827206
+    },
+    {
+        "channel": "Tecnologia",
+        "message": "Ola, tudo bem?",
+        "sender": "Alice",
+        "timestamp": 1775667828252
+    },
+    {
+        "channel": "Tecnologia",
+        "message": "Round-robin no broker",
+        "sender": "Alice",
+        "timestamp": 1775667829301
+    },
+    {
+        "channel": "Tecnologia",
+        "message": "PubSub ativo",
+        "sender": "Alice",
+        "timestamp": 1775667830350
+    },
+    {
+        "channel": "Eventos",
+        "message": "ZeroMQ funcionando",
+        "sender": "Alice",
+        "timestamp": 1775667833400
+    },
+    {
+        "channel": "Eventos",
+        "message": "Mensagem de teste",
+        "sender": "Alice",
+        "timestamp": 1775667834447
+    },
+    {
+        "channel": "Eventos",
+        "message": "Round-robin no broker",
+        "sender": "Alice",
+        "timestamp": 1775667835494
+    },
+    {
+        "channel": "Eventos",
+        "message": "Alguem?",
+        "sender": "Alice",
+        "timestamp": 1775667836544
+    },
+    {
+        "channel": "Eventos",
+        "message": "Mensagem de teste",
+        "sender": "Alice",
+        "timestamp": 1775667837593
+    },
+    {
+        "channel": "Eventos",
+        "message": "ZeroMQ funcionando",
+        "sender": "Alice",
+        "timestamp": 1775667838644
+    },
+    {
+        "channel": "Eventos",
+        "message": "Ola, tudo bem?",
+        "sender": "Alice",
+        "timestamp": 1775667839692
+    },
+    {
+        "channel": "Eventos",
+        "message": "Teste",
+        "sender": "Alice",
+        "timestamp": 1775667840741
+    },
+    {
+        "channel": "Eventos",
+        "message": "Round-robin no broker",
+        "sender": "Alice",
+        "timestamp": 1775667841791
+    }
+]

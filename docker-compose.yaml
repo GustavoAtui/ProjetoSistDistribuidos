@@ -1,6 +1,12 @@
-version: '3.8'
-
 services:
+  proxy_pubsub:
+    container_name: PubSubProxy
+    build:
+      context: .
+      dockerfile: Dockerfile_pubsub
+    networks:
+      - chat_net
+
   broker:
     container_name: Broker
     build:
@@ -28,6 +34,9 @@ services:
       - ./data/server1:/app/data
     environment:
       - DATA_DIR=/app/data
+      - PUBSUB_PROXY=proxy_pubsub
+    depends_on:
+      - proxy_pubsub
     networks:
       - chat_net
 
@@ -40,6 +49,9 @@ services:
       - ./data/server2:/app/data
     environment:
       - DATA_DIR=/app/data
+      - PUBSUB_PROXY=proxy_pubsub
+    depends_on:
+      - proxy_pubsub
     networks:
       - chat_net
 
@@ -51,10 +63,11 @@ services:
     environment:
       - SERVER_HOST=broker
       - SERVER_PORT=8000
-      - CLIENT_NAMES=Alice,Carlos
-      - CHANNEL_NAMES=Jogos,Eventos
+      - PUBSUB_PROXY=proxy_pubsub
+      - CLIENT_NAME=Alice
     depends_on:
       - broker
+      - proxy_pubsub
     networks:
       - chat_net
 
@@ -66,10 +79,11 @@ services:
     environment:
       - SERVER_HOST=broker
       - SERVER_PORT=8000
-      - CLIENT_NAMES=Julia
-      - CHANNEL_NAMES=Tecnologia
+      - PUBSUB_PROXY=proxy_pubsub
+      - CLIENT_NAME=Carlos
     depends_on:
       - broker
+      - proxy_pubsub
     networks:
       - chat_net
 
