@@ -4,6 +4,7 @@ import com.chat.grpc.ChatProto;
 import java.io.*;
 import java.net.Socket;
 import java.util.*;
+import java.util.concurrent.atomic.AtomicLong;
 
 public class Client {
 
@@ -22,6 +23,32 @@ public class Client {
 
     private static volatile boolean running = true;
 
+    // ── Lamport logical clock ─────────────────────────────────────────────────
+    private static final AtomicLong lamportClock = new AtomicLong(0);
+
+    /**
+     * Increment Lamport clock before sending a message; returns the new value.
+     */
+    private static long lamportSend() {
+        return lamportClock.incrementAndGet();
+    }
+
+    /**
+     * Update Lamport clock on message receipt: max(local, received).
+     * Returns the updated clock value.
+     */
+    private static long lamportReceive(long received) {
+        long updated;
+        while (true) {
+            long current = lamportClock.get();
+            updated = Math.max(current, received);
+            if (lamportClock.compareAndSet(current, updated)) {
+                break;
+            }
+        }
+        return updated;
+    }
+
     public static void main(String[] args) {
         String serverAddress = System.getenv("SERVER_HOST");
         if (serverAddress == null) serverAddress = "localhost";
@@ -34,6 +61,8 @@ public class Client {
 
         String clientName = System.getenv("CLIENT_NAME");
         if (clientName == null) clientName = "Bot_" + new Random().nextInt(1000);
+
+        final String finalClientName = clientName;
 
         try {
             Thread.sleep(8000);
@@ -48,15 +77,22 @@ public class Client {
                 while (running) {
                     try {
                         byte[] topicBytes = subSocket.recv(0);
-                        byte[] payload = subSocket.recv(0);
+                        byte[] payload    = subSocket.recv(0);
                         if (topicBytes != null && payload != null) {
                             ChatProto.PubSubMessage msg = ChatProto.PubSubMessage.parseFrom(payload);
+
+                            // ── Lamport receive rule (SUB messages) ──────────
+                            long receivedLc = msg.getLamportClock();
+                            long updatedLc  = lamportReceive(receivedLc);
+
                             long recvTimestamp = System.currentTimeMillis();
                             System.out.println("[SUB] Canal: " + msg.getChannelName()
-                                    + " | De: " + msg.getSender()
-                                    + " | Msg: " + msg.getMessage()
-                                    + " | Enviado: " + msg.getTimestamp()
-                                    + " | Recebido: " + recvTimestamp);
+                                    + " | De: "        + msg.getSender()
+                                    + " | Msg: "       + msg.getMessage()
+                                    + " | Enviado: "   + msg.getTimestamp()
+                                    + " | Recebido: "  + recvTimestamp
+                                    + " | Lamport recv=" + receivedLc
+                                    + " local="        + updatedLc);
                         }
                     } catch (Exception e) {
                         if (running) {
@@ -70,21 +106,28 @@ public class Client {
 
             Socket socket = new Socket(serverAddress, serverPort);
             DataOutputStream out = new DataOutputStream(socket.getOutputStream());
-            DataInputStream in = new DataInputStream(socket.getInputStream());
+            DataInputStream  in  = new DataInputStream(socket.getInputStream());
 
-            System.out.println("\n=== " + clientName + " conectado ===");
+            System.out.println("\n=== " + finalClientName + " conectado ===");
 
+            // ── Login ─────────────────────────────────────────────────────────
+            long lc = lamportSend();
             ChatProto.LoginRequest loginReq = ChatProto.LoginRequest.newBuilder()
-                    .setUsername(clientName).build();
+                    .setUsername(finalClientName).build();
             ChatProto.Request reqLogin = ChatProto.Request.newBuilder()
                     .setTimestamp(System.currentTimeMillis())
+                    .setLamportClock(lc)
                     .setLogin(loginReq).build();
-            System.out.println("-> Login: " + clientName);
+            System.out.println("-> Login: " + finalClientName + " (Lamport=" + lc + ")");
             sendRequest(reqLogin, out);
+
             ChatProto.Response resLogin = receiveResponse(in);
             if (resLogin != null && resLogin.hasLogin()) {
+                long updatedLc = lamportReceive(resLogin.getLamportClock());
                 if (resLogin.getLogin().getSuccess()) {
-                    System.out.println("<- Autenticado (Timestamp: " + resLogin.getTimestamp() + ")");
+                    System.out.println("<- Autenticado (Timestamp: " + resLogin.getTimestamp()
+                            + " | Lamport recv=" + resLogin.getLamportClock()
+                            + " local=" + updatedLc + ")");
                 } else {
                     System.out.println("<- Falha: " + resLogin.getLogin().getErrorMessage());
                 }
@@ -92,30 +135,43 @@ public class Client {
 
             Thread.sleep(1000);
 
+            // ── List channels ─────────────────────────────────────────────────
+            lc = lamportSend();
             ChatProto.Request reqList = ChatProto.Request.newBuilder()
                     .setTimestamp(System.currentTimeMillis())
+                    .setLamportClock(lc)
                     .setListChannels(ChatProto.ListChannelsRequest.newBuilder().build()).build();
-            System.out.println("\n-> Listando canais...");
+            System.out.println("\n-> Listando canais... (Lamport=" + lc + ")");
             sendRequest(reqList, out);
+
             ChatProto.Response resList = receiveResponse(in);
             List<String> availableChannels = new ArrayList<>();
             if (resList != null && resList.hasListChannels()) {
+                long updatedLc = lamportReceive(resList.getLamportClock());
                 availableChannels = new ArrayList<>(resList.getListChannels().getChannelsList());
-                System.out.println("<- Canais: " + availableChannels);
+                System.out.println("<- Canais: " + availableChannels
+                        + " (Lamport recv=" + resList.getLamportClock()
+                        + " local=" + updatedLc + ")");
             }
 
+            // ── Create channel if needed ──────────────────────────────────────
             if (availableChannels.size() < 5) {
-                String newChannel = "Canal_" + clientName;
+                String newChannel = "Canal_" + finalClientName;
+                lc = lamportSend();
                 ChatProto.Request reqCreate = ChatProto.Request.newBuilder()
                         .setTimestamp(System.currentTimeMillis())
+                        .setLamportClock(lc)
                         .setCreateChannel(ChatProto.CreateChannelRequest.newBuilder()
                                 .setChannelName(newChannel).build()).build();
-                System.out.println("-> Criando canal: " + newChannel);
+                System.out.println("-> Criando canal: " + newChannel + " (Lamport=" + lc + ")");
                 sendRequest(reqCreate, out);
+
                 ChatProto.Response resCreate = receiveResponse(in);
                 if (resCreate != null && resCreate.hasCreateChannel()) {
+                    long updatedLc = lamportReceive(resCreate.getLamportClock());
                     if (resCreate.getCreateChannel().getSuccess()) {
-                        System.out.println("<- Canal criado");
+                        System.out.println("<- Canal criado (Lamport recv="
+                                + resCreate.getLamportClock() + " local=" + updatedLc + ")");
                         availableChannels.add(newChannel);
                     } else {
                         System.out.println("<- " + resCreate.getCreateChannel().getErrorMessage());
@@ -125,15 +181,20 @@ public class Client {
 
             Thread.sleep(500);
 
+            // ── Refresh channel list ──────────────────────────────────────────
+            lc = lamportSend();
             ChatProto.Request reqList2 = ChatProto.Request.newBuilder()
                     .setTimestamp(System.currentTimeMillis())
+                    .setLamportClock(lc)
                     .setListChannels(ChatProto.ListChannelsRequest.newBuilder().build()).build();
             sendRequest(reqList2, out);
             ChatProto.Response resList2 = receiveResponse(in);
             if (resList2 != null && resList2.hasListChannels()) {
+                lamportReceive(resList2.getLamportClock());
                 availableChannels = new ArrayList<>(resList2.getListChannels().getChannelsList());
             }
 
+            // ── Subscribe to channels ─────────────────────────────────────────
             Random rand = new Random();
             while (subscribedTopics.size() < 3 && !availableChannels.isEmpty()) {
                 String topic = availableChannels.get(rand.nextInt(availableChannels.size()));
@@ -153,6 +214,7 @@ public class Client {
 
             Thread.sleep(1000);
 
+            // ── Main publish loop ─────────────────────────────────────────────
             System.out.println("\n=== Iniciando loop de publicacao ===");
             while (true) {
                 if (availableChannels.isEmpty()) {
@@ -167,14 +229,22 @@ public class Client {
                     ChatProto.PublishRequest pubReq = ChatProto.PublishRequest.newBuilder()
                             .setChannelName(targetChannel)
                             .setMessage(msgText).build();
+                    lc = lamportSend();
                     ChatProto.Request reqPub = ChatProto.Request.newBuilder()
                             .setTimestamp(System.currentTimeMillis())
+                            .setLamportClock(lc)
                             .setPublish(pubReq).build();
                     sendRequest(reqPub, out);
+
                     ChatProto.Response resPub = receiveResponse(in);
                     if (resPub != null && resPub.hasPublish()) {
+                        long updatedLc = lamportReceive(resPub.getLamportClock());
                         if (resPub.getPublish().getSuccess()) {
-                            System.out.println("[PUB] " + clientName + " -> " + targetChannel + ": " + msgText);
+                            System.out.println("[PUB] " + finalClientName + " -> " + targetChannel
+                                    + ": " + msgText
+                                    + " (Lamport send=" + lc
+                                    + " recv=" + resPub.getLamportClock()
+                                    + " local=" + updatedLc + ")");
                         } else {
                             System.out.println("[PUB] Erro: " + resPub.getPublish().getErrorMessage());
                         }
@@ -198,7 +268,7 @@ public class Client {
     }
 
     private static ChatProto.Response receiveResponse(DataInputStream in) throws IOException {
-        int length = in.readInt();
+        int length    = in.readInt();
         byte[] payload = new byte[length];
         in.readFully(payload);
         return ChatProto.Response.parseFrom(payload);

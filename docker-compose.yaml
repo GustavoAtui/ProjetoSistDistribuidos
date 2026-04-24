@@ -7,6 +7,14 @@ services:
     networks:
       - chat_net
 
+  referencia:
+    container_name: Referencia
+    build:
+      context: .
+      dockerfile: Dockerfile_referencia
+    networks:
+      - chat_net
+
   broker:
     container_name: Broker
     build:
@@ -35,8 +43,12 @@ services:
     environment:
       - DATA_DIR=/app/data
       - PUBSUB_PROXY=proxy_pubsub
+      - REF_HOST=referencia
+      - REF_PORT=6000
+      - SERVER_NAME=server1
     depends_on:
       - proxy_pubsub
+      - referencia
     networks:
       - chat_net
 
@@ -50,8 +62,12 @@ services:
     environment:
       - DATA_DIR=/app/data
       - PUBSUB_PROXY=proxy_pubsub
+      - REF_HOST=referencia
+      - REF_PORT=6000
+      - SERVER_NAME=server2
     depends_on:
       - proxy_pubsub
+      - referencia
     networks:
       - chat_net
 
