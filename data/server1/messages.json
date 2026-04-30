@@ -2920,5 +2920,747 @@
         "message": "Round-robin no broker!",
         "sender": "Carlos",
         "timestamp": 1775772557600
+    },
+    {
+        "channel": "Canal_Alice",
+        "message": "Ola, tudo bem?",
+        "sender": "Alice",
+        "timestamp": 1777057751475,
+        "lamport_clock": 10
+    },
+    {
+        "channel": "Canal_Alice",
+        "message": "Ola, tudo bem?",
+        "sender": "Alice",
+        "timestamp": 1777057752546,
+        "lamport_clock": 12
+    },
+    {
+        "channel": "Canal_Alice",
+        "message": "Teste",
+        "sender": "Alice",
+        "timestamp": 1777057753597,
+        "lamport_clock": 14
+    },
+    {
+        "channel": "Canal_Alice",
+        "message": "PubSub ativo",
+        "sender": "Alice",
+        "timestamp": 1777057754647,
+        "lamport_clock": 16
+    },
+    {
+        "channel": "Canal_Alice",
+        "message": "Alguem?",
+        "sender": "Alice",
+        "timestamp": 1777057755697,
+        "lamport_clock": 18
+    },
+    {
+        "channel": "Canal_Alice",
+        "message": "Mensagem de teste",
+        "sender": "Alice",
+        "timestamp": 1777057756746,
+        "lamport_clock": 20
+    },
+    {
+        "channel": "Canal_Alice",
+        "message": "Teste",
+        "sender": "Alice",
+        "timestamp": 1777057757798,
+        "lamport_clock": 23
+    },
+    {
+        "channel": "Canal_Alice",
+        "message": "PubSub ativo",
+        "sender": "Alice",
+        "timestamp": 1777057758849,
+        "lamport_clock": 25
+    },
+    {
+        "channel": "Canal_Alice",
+        "message": "Boa noite",
+        "sender": "Alice",
+        "timestamp": 1777057759893,
+        "lamport_clock": 27
+    },
+    {
+        "channel": "Canal_Alice",
+        "message": "ZeroMQ funcionando",
+        "sender": "Alice",
+        "timestamp": 1777057760938,
+        "lamport_clock": 29
+    },
+    {
+        "channel": "Canal_Alice",
+        "message": "Mensagem",
+        "sender": "Alice",
+        "timestamp": 1777057763983,
+        "lamport_clock": 31
+    },
+    {
+        "channel": "Canal_Alice",
+        "message": "Alguem?",
+        "sender": "Alice",
+        "timestamp": 1777057765028,
+        "lamport_clock": 33
+    },
+    {
+        "channel": "Canal_Alice",
+        "message": "Alguem?",
+        "sender": "Alice",
+        "timestamp": 1777057766074,
+        "lamport_clock": 35
+    },
+    {
+        "channel": "Canal_Alice",
+        "message": "Ola, tudo bem?",
+        "sender": "Alice",
+        "timestamp": 1777057767120,
+        "lamport_clock": 37
+    },
+    {
+        "channel": "Canal_Alice",
+        "message": "Boa noite",
+        "sender": "Alice",
+        "timestamp": 1777057768165,
+        "lamport_clock": 39
+    },
+    {
+        "channel": "Canal_Alice",
+        "message": "Mensagem",
+        "sender": "Alice",
+        "timestamp": 1777057769210,
+        "lamport_clock": 41
+    },
+    {
+        "channel": "Canal_Alice",
+        "message": "Vamos jogar?",
+        "sender": "Alice",
+        "timestamp": 1777057770256,
+        "lamport_clock": 44
+    },
+    {
+        "channel": "Eventos",
+        "message": "Vamos jogar?",
+        "sender": "Carlos",
+        "timestamp": 1777549455603,
+        "lamport_clock": 9
+    },
+    {
+        "channel": "Eventos",
+        "message": "Mensagem",
+        "sender": "Carlos",
+        "timestamp": 1777549456682,
+        "lamport_clock": 11
+    },
+    {
+        "channel": "Eventos",
+        "message": "Mensagem",
+        "sender": "Carlos",
+        "timestamp": 1777549457731,
+        "lamport_clock": 13
+    },
+    {
+        "channel": "Eventos",
+        "message": "Teste",
+        "sender": "Carlos",
+        "timestamp": 1777549458780,
+        "lamport_clock": 15
+    },
+    {
+        "channel": "Eventos",
+        "message": "PubSub ativo",
+        "sender": "Carlos",
+        "timestamp": 1777549459831,
+        "lamport_clock": 17
+    },
+    {
+        "channel": "Eventos",
+        "message": "Ola, tudo bem?",
+        "sender": "Carlos",
+        "timestamp": 1777549460880,
+        "lamport_clock": 19
+    },
+    {
+        "channel": "Eventos",
+        "message": "PubSub ativo",
+        "sender": "Carlos",
+        "timestamp": 1777549461935,
+        "lamport_clock": 22
+    },
+    {
+        "channel": "Eventos",
+        "message": "Vamos jogar?",
+        "sender": "Carlos",
+        "timestamp": 1777549462987,
+        "lamport_clock": 24
+    },
+    {
+        "channel": "Eventos",
+        "message": "Ola, tudo bem?",
+        "sender": "Carlos",
+        "timestamp": 1777549464037,
+        "lamport_clock": 26
+    },
+    {
+        "channel": "Eventos",
+        "message": "Vamos jogar?",
+        "sender": "Carlos",
+        "timestamp": 1777549465090,
+        "lamport_clock": 28
+    },
+    {
+        "channel": "Canal_Alice",
+        "message": "Mensagem",
+        "sender": "Carlos",
+        "timestamp": 1777549468142,
+        "lamport_clock": 30
+    },
+    {
+        "channel": "Canal_Alice",
+        "message": "Alguem?",
+        "sender": "Carlos",
+        "timestamp": 1777549469193,
+        "lamport_clock": 32
+    },
+    {
+        "channel": "Canal_Alice",
+        "message": "Round-robin no broker",
+        "sender": "Carlos",
+        "timestamp": 1777549470243,
+        "lamport_clock": 34
+    },
+    {
+        "channel": "Canal_Alice",
+        "message": "Boa noite",
+        "sender": "Carlos",
+        "timestamp": 1777549471300,
+        "lamport_clock": 36
+    },
+    {
+        "channel": "Canal_Alice",
+        "message": "Vamos jogar?",
+        "sender": "Carlos",
+        "timestamp": 1777549472350,
+        "lamport_clock": 38
+    },
+    {
+        "channel": "Canal_Alice",
+        "message": "PubSub ativo",
+        "sender": "Carlos",
+        "timestamp": 1777549473399,
+        "lamport_clock": 40
+    },
+    {
+        "channel": "Canal_Alice",
+        "message": "Ola, tudo bem?",
+        "sender": "Carlos",
+        "timestamp": 1777549474454,
+        "lamport_clock": 43
+    },
+    {
+        "channel": "Canal_Alice",
+        "message": "Boa noite",
+        "sender": "Carlos",
+        "timestamp": 1777549475505,
+        "lamport_clock": 45
+    },
+    {
+        "channel": "Canal_Alice",
+        "message": "Mensagem de teste",
+        "sender": "Carlos",
+        "timestamp": 1777549476554,
+        "lamport_clock": 47
+    },
+    {
+        "channel": "Canal_Alice",
+        "message": "PubSub ativo",
+        "sender": "Carlos",
+        "timestamp": 1777549477607,
+        "lamport_clock": 49
+    },
+    {
+        "channel": "Canal_Alice",
+        "message": "Vamos jogar?",
+        "sender": "Carlos",
+        "timestamp": 1777549480658,
+        "lamport_clock": 51
+    },
+    {
+        "channel": "Canal_Alice",
+        "message": "Alguem?",
+        "sender": "Carlos",
+        "timestamp": 1777549481710,
+        "lamport_clock": 53
+    },
+    {
+        "channel": "Canal_Alice",
+        "message": "Boa noite",
+        "sender": "Carlos",
+        "timestamp": 1777549482762,
+        "lamport_clock": 55
+    },
+    {
+        "channel": "Canal_Alice",
+        "message": "Alguem?",
+        "sender": "Carlos",
+        "timestamp": 1777549483815,
+        "lamport_clock": 57
+    },
+    {
+        "channel": "Canal_Alice",
+        "message": "Mensagem",
+        "sender": "Carlos",
+        "timestamp": 1777549484867,
+        "lamport_clock": 59
+    },
+    {
+        "channel": "Canal_Alice",
+        "message": "Mensagem",
+        "sender": "Carlos",
+        "timestamp": 1777549485920,
+        "lamport_clock": 61
+    },
+    {
+        "channel": "Canal_Alice",
+        "message": "Alguem?",
+        "sender": "Carlos",
+        "timestamp": 1777549486976,
+        "lamport_clock": 64
+    },
+    {
+        "channel": "Canal_Alice",
+        "message": "Boa noite",
+        "sender": "Carlos",
+        "timestamp": 1777549488025,
+        "lamport_clock": 66
+    },
+    {
+        "channel": "Canal_Alice",
+        "message": "Vamos jogar?",
+        "sender": "Carlos",
+        "timestamp": 1777549489078,
+        "lamport_clock": 68
+    },
+    {
+        "channel": "Canal_Alice",
+        "message": "ZeroMQ funcionando",
+        "sender": "Carlos",
+        "timestamp": 1777549490128,
+        "lamport_clock": 70
+    },
+    {
+        "channel": "Eventos",
+        "message": "ZeroMQ funcionando",
+        "sender": "Carlos",
+        "timestamp": 1777549493180,
+        "lamport_clock": 72
+    },
+    {
+        "channel": "Eventos",
+        "message": "Mensagem",
+        "sender": "Carlos",
+        "timestamp": 1777549494231,
+        "lamport_clock": 74
+    },
+    {
+        "channel": "Eventos",
+        "message": "Teste",
+        "sender": "Carlos",
+        "timestamp": 1777549495284,
+        "lamport_clock": 76
+    },
+    {
+        "channel": "Eventos",
+        "message": "PubSub ativo",
+        "sender": "Carlos",
+        "timestamp": 1777549496338,
+        "lamport_clock": 78
+    },
+    {
+        "channel": "Eventos",
+        "message": "PubSub ativo",
+        "sender": "Carlos",
+        "timestamp": 1777549497388,
+        "lamport_clock": 80
+    },
+    {
+        "channel": "Eventos",
+        "message": "ZeroMQ funcionando",
+        "sender": "Carlos",
+        "timestamp": 1777549498441,
+        "lamport_clock": 82
+    },
+    {
+        "channel": "Eventos",
+        "message": "Vamos jogar?",
+        "sender": "Carlos",
+        "timestamp": 1777549499494,
+        "lamport_clock": 85
+    },
+    {
+        "channel": "Eventos",
+        "message": "Vamos jogar?",
+        "sender": "Carlos",
+        "timestamp": 1777549500546,
+        "lamport_clock": 87
+    },
+    {
+        "channel": "Eventos",
+        "message": "PubSub ativo",
+        "sender": "Carlos",
+        "timestamp": 1777549501598,
+        "lamport_clock": 89
+    },
+    {
+        "channel": "Eventos",
+        "message": "Alguem?",
+        "sender": "Carlos",
+        "timestamp": 1777549502649,
+        "lamport_clock": 91
+    },
+    {
+        "channel": "Tecnologia",
+        "message": "PubSub ativo",
+        "sender": "Carlos",
+        "timestamp": 1777549505701,
+        "lamport_clock": 93
+    },
+    {
+        "channel": "Tecnologia",
+        "message": "Alguem?",
+        "sender": "Carlos",
+        "timestamp": 1777549506752,
+        "lamport_clock": 95
+    },
+    {
+        "channel": "Tecnologia",
+        "message": "Alguem?",
+        "sender": "Carlos",
+        "timestamp": 1777549507807,
+        "lamport_clock": 97
+    },
+    {
+        "channel": "Tecnologia",
+        "message": "Mensagem",
+        "sender": "Carlos",
+        "timestamp": 1777549508856,
+        "lamport_clock": 99
+    },
+    {
+        "channel": "Tecnologia",
+        "message": "Round-robin no broker",
+        "sender": "Carlos",
+        "timestamp": 1777549509910,
+        "lamport_clock": 101
+    },
+    {
+        "channel": "Tecnologia",
+        "message": "Mensagem de teste",
+        "sender": "Carlos",
+        "timestamp": 1777549510960,
+        "lamport_clock": 103
+    },
+    {
+        "channel": "Tecnologia",
+        "message": "Mensagem",
+        "sender": "Carlos",
+        "timestamp": 1777549512011,
+        "lamport_clock": 106
+    },
+    {
+        "channel": "Tecnologia",
+        "message": "Round-robin no broker",
+        "sender": "Carlos",
+        "timestamp": 1777549513067,
+        "lamport_clock": 108
+    },
+    {
+        "channel": "Tecnologia",
+        "message": "Teste",
+        "sender": "Carlos",
+        "timestamp": 1777549514117,
+        "lamport_clock": 110
+    },
+    {
+        "channel": "Tecnologia",
+        "message": "ZeroMQ funcionando",
+        "sender": "Carlos",
+        "timestamp": 1777549515171,
+        "lamport_clock": 112
+    },
+    {
+        "channel": "Canal_Alice",
+        "message": "Mensagem de teste",
+        "sender": "Carlos",
+        "timestamp": 1777549518225,
+        "lamport_clock": 114
+    },
+    {
+        "channel": "Canal_Alice",
+        "message": "Teste",
+        "sender": "Carlos",
+        "timestamp": 1777549519278,
+        "lamport_clock": 116
+    },
+    {
+        "channel": "Canal_Alice",
+        "message": "Teste",
+        "sender": "Carlos",
+        "timestamp": 1777549520329,
+        "lamport_clock": 118
+    },
+    {
+        "channel": "Canal_Alice",
+        "message": "Ola, tudo bem?",
+        "sender": "Carlos",
+        "timestamp": 1777549521379,
+        "lamport_clock": 120
+    },
+    {
+        "channel": "Canal_Alice",
+        "message": "Alguem?",
+        "sender": "Carlos",
+        "timestamp": 1777549522433,
+        "lamport_clock": 122
+    },
+    {
+        "channel": "Canal_Alice",
+        "message": "PubSub ativo",
+        "sender": "Carlos",
+        "timestamp": 1777549523483,
+        "lamport_clock": 124
+    },
+    {
+        "channel": "Canal_Alice",
+        "message": "Ola, tudo bem?",
+        "sender": "Carlos",
+        "timestamp": 1777549524537,
+        "lamport_clock": 127
+    },
+    {
+        "channel": "Canal_Alice",
+        "message": "Vamos jogar?",
+        "sender": "Carlos",
+        "timestamp": 1777549525589,
+        "lamport_clock": 129
+    },
+    {
+        "channel": "Canal_Alice",
+        "message": "Round-robin no broker",
+        "sender": "Carlos",
+        "timestamp": 1777549526640,
+        "lamport_clock": 131
+    },
+    {
+        "channel": "Canal_Alice",
+        "message": "PubSub ativo",
+        "sender": "Carlos",
+        "timestamp": 1777549527691,
+        "lamport_clock": 133
+    },
+    {
+        "channel": "Eventos",
+        "message": "Vamos jogar?",
+        "sender": "Alice",
+        "timestamp": 1777549634910,
+        "lamport_clock": 9
+    },
+    {
+        "channel": "Eventos",
+        "message": "Boa noite",
+        "sender": "Alice",
+        "timestamp": 1777549635981,
+        "lamport_clock": 11
+    },
+    {
+        "channel": "Eventos",
+        "message": "PubSub ativo",
+        "sender": "Alice",
+        "timestamp": 1777549637032,
+        "lamport_clock": 13
+    },
+    {
+        "channel": "Eventos",
+        "message": "Alguem?",
+        "sender": "Alice",
+        "timestamp": 1777549638076,
+        "lamport_clock": 15
+    },
+    {
+        "channel": "Eventos",
+        "message": "PubSub ativo",
+        "sender": "Alice",
+        "timestamp": 1777549639125,
+        "lamport_clock": 17
+    },
+    {
+        "channel": "Eventos",
+        "message": "ZeroMQ funcionando",
+        "sender": "Alice",
+        "timestamp": 1777549640177,
+        "lamport_clock": 19
+    },
+    {
+        "channel": "Eventos",
+        "message": "PubSub ativo",
+        "sender": "Alice",
+        "timestamp": 1777549641230,
+        "lamport_clock": 22
+    },
+    {
+        "channel": "Eventos",
+        "message": "Mensagem de teste",
+        "sender": "Alice",
+        "timestamp": 1777549642278,
+        "lamport_clock": 24
+    },
+    {
+        "channel": "Eventos",
+        "message": "Boa noite",
+        "sender": "Alice",
+        "timestamp": 1777549643328,
+        "lamport_clock": 26
+    },
+    {
+        "channel": "Eventos",
+        "message": "Alguem?",
+        "sender": "Alice",
+        "timestamp": 1777549644377,
+        "lamport_clock": 28
+    },
+    {
+        "channel": "Tecnologia",
+        "message": "Boa noite",
+        "sender": "Alice",
+        "timestamp": 1777549647427,
+        "lamport_clock": 30
+    },
+    {
+        "channel": "Tecnologia",
+        "message": "Mensagem",
+        "sender": "Carlos",
+        "timestamp": 1777549723179,
+        "lamport_clock": 9
+    },
+    {
+        "channel": "Tecnologia",
+        "message": "PubSub ativo",
+        "sender": "Carlos",
+        "timestamp": 1777549724241,
+        "lamport_clock": 11
+    },
+    {
+        "channel": "Tecnologia",
+        "message": "PubSub ativo",
+        "sender": "Carlos",
+        "timestamp": 1777549725291,
+        "lamport_clock": 13
+    },
+    {
+        "channel": "Tecnologia",
+        "message": "Alguem?",
+        "sender": "Carlos",
+        "timestamp": 1777549726342,
+        "lamport_clock": 15
+    },
+    {
+        "channel": "Tecnologia",
+        "message": "Round-robin no broker",
+        "sender": "Carlos",
+        "timestamp": 1777549727394,
+        "lamport_clock": 17
+    },
+    {
+        "channel": "Tecnologia",
+        "message": "Boa noite",
+        "sender": "Carlos",
+        "timestamp": 1777549728444,
+        "lamport_clock": 19
+    },
+    {
+        "channel": "Tecnologia",
+        "message": "Ola, tudo bem?",
+        "sender": "Carlos",
+        "timestamp": 1777549729497,
+        "lamport_clock": 22
+    },
+    {
+        "channel": "Tecnologia",
+        "message": "ZeroMQ funcionando",
+        "sender": "Carlos",
+        "timestamp": 1777549730549,
+        "lamport_clock": 25
+    },
+    {
+        "channel": "Tecnologia",
+        "message": "Boa noite",
+        "sender": "Carlos",
+        "timestamp": 1777549731599,
+        "lamport_clock": 27
+    },
+    {
+        "channel": "Tecnologia",
+        "message": "Ola, tudo bem?",
+        "sender": "Carlos",
+        "timestamp": 1777549732643,
+        "lamport_clock": 29
+    },
+    {
+        "channel": "Eventos",
+        "message": "Mensagem de teste",
+        "sender": "Carlos",
+        "timestamp": 1777549735687,
+        "lamport_clock": 31
+    },
+    {
+        "channel": "Eventos",
+        "message": "Mensagem de teste",
+        "sender": "Carlos",
+        "timestamp": 1777549736731,
+        "lamport_clock": 33
+    },
+    {
+        "channel": "Eventos",
+        "message": "ZeroMQ funcionando",
+        "sender": "Carlos",
+        "timestamp": 1777549737775,
+        "lamport_clock": 35
+    },
+    {
+        "channel": "Eventos",
+        "message": "Round-robin no broker",
+        "sender": "Carlos",
+        "timestamp": 1777549738819,
+        "lamport_clock": 37
+    },
+    {
+        "channel": "Eventos",
+        "message": "PubSub ativo",
+        "sender": "Carlos",
+        "timestamp": 1777549739863,
+        "lamport_clock": 39
+    },
+    {
+        "channel": "Eventos",
+        "message": "Alguem?",
+        "sender": "Carlos",
+        "timestamp": 1777549740907,
+        "lamport_clock": 41
+    },
+    {
+        "channel": "Eventos",
+        "message": "Mensagem",
+        "sender": "Carlos",
+        "timestamp": 1777549741951,
+        "lamport_clock": 44
+    },
+    {
+        "channel": "Eventos",
+        "message": "PubSub ativo",
+        "sender": "Carlos",
+        "timestamp": 1777549742995,
+        "lamport_clock": 46
     }
 ]

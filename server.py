@@ -36,7 +36,15 @@ def lamport_receive(received_counter: int):
         lamport_clock = max(lamport_clock, received_counter)
         return lamport_clock
 
-# ── Physical clock offset (ms) synced from the reference service ─────────────
+# ── Coordinator and Election state ───────────────────────────────────────────
+COORDINATOR        = None
+coordinator_lock   = threading.Lock()
+MY_RANK            = -1
+INTERNAL_PORT      = 5001
+is_electing        = False
+election_lock      = threading.Lock()
+
+# ── Physical clock offset (ms) synced from the COORDINATOR ───────────────────
 clock_offset      = 0
 clock_offset_lock = threading.Lock()
 
@@ -117,6 +125,7 @@ def recvall(sock, n):
 # ── Reference service interactions ────────────────────────────────────────────
 def register_with_reference():
     """Register this server with the reference service and obtain its rank."""
+    global MY_RANK
     for attempt in range(10):
         try:
             sock = get_ref_socket()
@@ -125,9 +134,9 @@ def register_with_reference():
             sock.send_string(f"REQ: {SERVER_NAME}")
             reply = sock.recv_string()
             # reply format: "REP: <rank>"
-            rank = int(reply.split(":", 1)[1].strip())
-            print(f"[{SERVER_NAME}] Rank recebido: {rank} (Lamport={lc})")
-            return rank
+            MY_RANK = int(reply.split(":", 1)[1].strip())
+            print(f"[{SERVER_NAME}] Rank recebido: {MY_RANK} (Lamport={lc})")
+            return MY_RANK
         except Exception as e:
             print(f"[{SERVER_NAME}] Tentativa {attempt+1} de registro falhou: {e}")
             # Reset the socket so a fresh one is created next time
@@ -141,27 +150,8 @@ def register_with_reference():
     print(f"[{SERVER_NAME}] Nao foi possivel registrar na referencia.")
     return -1
 
-def sync_clock_with_reference():
-    """Ask the reference service for the current physical time and update offset."""
-    global clock_offset
-    try:
-        sock = get_ref_socket()
-        lc   = lamport_send()
-        sock.send_string("REQ: time")
-        reply     = sock.recv_string()           # "REP: <ms>"
-        ref_time  = int(reply.split(":", 1)[1].strip())
-        local_now = int(time.time() * 1000)
-        with clock_offset_lock:
-            clock_offset = ref_time - local_now
-        print(
-            f"[{SERVER_NAME}] Relogio sincronizado: offset={clock_offset}ms "
-            f"(Lamport={lc})"
-        )
-    except Exception as e:
-        print(f"[{SERVER_NAME}] Erro ao sincronizar relogio: {e}")
-
 def send_heartbeat():
-    """Send heartbeat to the reference service and synchronize physical clock."""
+    """Send heartbeat to the reference service."""
     try:
         sock = get_ref_socket()
         lc   = lamport_send()
@@ -169,8 +159,6 @@ def send_heartbeat():
         sock.send_string(f"REQ: {SERVER_NAME}")
         reply = sock.recv_string()   # "REP: OK"
         print(f"[{SERVER_NAME}] Heartbeat: {reply}")
-        # Take advantage of the round-trip to sync the physical clock
-        sync_clock_with_reference()
     except Exception as e:
         print(f"[{SERVER_NAME}] Erro no heartbeat: {e}")
         if hasattr(_thread_local, "ref_socket"):
@@ -179,6 +167,143 @@ def send_heartbeat():
             except Exception:
                 pass
             del _thread_local.ref_socket
+
+# ── Election and Internal Sync ───────────────────────────────────────────────
+def start_election():
+    """Bully election algorithm to choose a new coordinator."""
+    global is_electing, COORDINATOR
+    with election_lock:
+        if is_electing:
+            return
+        is_electing = True
+    
+    print(f"[{SERVER_NAME}] Iniciando eleicao...")
+    
+    try:
+        sock = get_ref_socket()
+        sock.send_string("REQ: list")
+        reply = sock.recv_string()
+        servers_list = json.loads(reply.split(":", 1)[1].strip())
+    except Exception as e:
+        print(f"[{SERVER_NAME}] Erro ao obter lista de servidores para eleicao: {e}")
+        with election_lock: is_electing = False
+        return
+
+    higher_servers = [s for s in servers_list if s["rank"] > MY_RANK]
+    someone_higher_replied = False
+    
+    if higher_servers:
+        for s in higher_servers:
+            target = s["name"]
+            try:
+                ctx = zmq.Context.instance()
+                req_sock = ctx.socket(zmq.REQ)
+                req_sock.setsockopt(zmq.RCVTIMEO, 2000)
+                req_sock.setsockopt(zmq.LINGER, 0)
+                req_sock.connect(f"tcp://{target}:{INTERNAL_PORT}")
+                
+                req_sock.send_string("REQ: eleição")
+                rep = req_sock.recv_string()
+                if rep == "REP: OK":
+                    someone_higher_replied = True
+                    print(f"[{SERVER_NAME}] '{target}' respondeu OK na eleicao.")
+                    req_sock.close()
+                    break
+                req_sock.close()
+            except Exception:
+                pass
+
+    if not someone_higher_replied:
+        print(f"[{SERVER_NAME}] Eu sou o novo coordenador!")
+        with coordinator_lock:
+            COORDINATOR = SERVER_NAME
+        
+        # Announce victory via PUB/SUB on topic 'servers'
+        try:
+            topic = "servers".encode('utf-8')
+            payload = SERVER_NAME.encode('utf-8')
+            pub_socket.send_multipart([topic, payload])
+        except Exception as e:
+            print(f"[{SERVER_NAME}] Erro ao anunciar vitoria: {e}")
+
+    with election_lock:
+        is_electing = False
+
+def sync_clock_with_coordinator():
+    """Ask the coordinator for the current time (Berkeley adaptation)."""
+    global clock_offset
+    with coordinator_lock:
+        coord = COORDINATOR
+    
+    if not coord:
+        print(f"[{SERVER_NAME}] Sem coordenador. Iniciando eleicao...")
+        threading.Thread(target=start_election, daemon=True).start()
+        return
+
+    if coord == SERVER_NAME:
+        # Coordinator doesn't sync with itself
+        return
+
+    try:
+        ctx = zmq.Context.instance()
+        req_sock = ctx.socket(zmq.REQ)
+        req_sock.setsockopt(zmq.RCVTIMEO, 2000)
+        req_sock.setsockopt(zmq.LINGER, 0)
+        req_sock.connect(f"tcp://{coord}:{INTERNAL_PORT}")
+        
+        req_sock.send_string("REQ: relógio")
+        reply = req_sock.recv_string()
+        ref_time = int(reply.split(":", 1)[1].strip())
+        local_now = int(time.time() * 1000)
+        
+        with clock_offset_lock:
+            clock_offset = ref_time - local_now
+        print(f"[{SERVER_NAME}] Sincronizado com '{coord}': offset={clock_offset}ms")
+        req_sock.close()
+    except Exception as e:
+        print(f"[{SERVER_NAME}] Falha na sincronizacao com '{coord}': {e}")
+        # Coordinator might be down, trigger election
+        threading.Thread(target=start_election, daemon=True).start()
+
+def handle_internal_requests():
+    """Thread function to handle election and clock requests from other servers."""
+    context = zmq.Context()
+    socket = context.socket(zmq.REP)
+    socket.bind(f"tcp://0.0.0.0:{INTERNAL_PORT}")
+    print(f"[{SERVER_NAME}] Escutando requisicoes internas na porta {INTERNAL_PORT}")
+    
+    while True:
+        try:
+            message = socket.recv_string()
+            if message == "REQ: eleição":
+                socket.send_string("REP: OK")
+                threading.Thread(target=start_election, daemon=True).start()
+            elif message == "REQ: relógio":
+                # Coordinator provides its system time
+                socket.send_string(f"REP: {int(time.time() * 1000)}")
+            else:
+                socket.send_string("REP: ERROR")
+        except Exception as e:
+            print(f"[{SERVER_NAME}] Erro no socket interno: {e}")
+
+def listen_for_coordinator():
+    """Thread function to subscribe to 'servers' topic for coordinator updates."""
+    context = zmq.Context()
+    socket = context.socket(zmq.SUB)
+    socket.connect(f"tcp://{PUBSUB_PROXY}:5558")
+    socket.setsockopt_string(zmq.SUBSCRIBE, "servers")
+    print(f"[{SERVER_NAME}] Inscrito no topico 'servers' para eleicao")
+    
+    while True:
+        try:
+            topic, payload = socket.recv_multipart()
+            new_coord = payload.decode('utf-8')
+            global COORDINATOR
+            with coordinator_lock:
+                COORDINATOR = new_coord
+            print(f"[{SERVER_NAME}] Novo coordenador reconhecido: {COORDINATOR}")
+        except Exception as e:
+            print(f"[{SERVER_NAME}] Erro ao receber PUB do coordenador: {e}")
 
 # ── Client handler ────────────────────────────────────────────────────────────
 def handle_client(conn, addr):
@@ -212,10 +337,10 @@ def handle_client(conn, addr):
                 count_snapshot    = client_msg_count
 
             if count_snapshot % 10 == 0:
-                hb_thread = threading.Thread(
-                    target=send_heartbeat, daemon=True
-                )
-                hb_thread.start()
+                threading.Thread(target=send_heartbeat, daemon=True).start()
+
+            if count_snapshot % 15 == 0:
+                threading.Thread(target=sync_clock_with_coordinator, daemon=True).start()
 
             # ── Build response ─────────────────────────────────────────────────
             res             = chat_pb2.Response()
@@ -324,8 +449,12 @@ def main():
     rank = register_with_reference()
     print(f"[{SERVER_NAME}] Rank: {rank}")
 
-    # Initial clock sync
-    sync_clock_with_reference()
+    # Start internal server and coordinator listener
+    threading.Thread(target=handle_internal_requests, daemon=True).start()
+    threading.Thread(target=listen_for_coordinator, daemon=True).start()
+
+    # Initial election/sync
+    threading.Thread(target=sync_clock_with_coordinator, daemon=True).start()
 
     port   = 5000
     host   = '0.0.0.0'

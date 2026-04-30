@@ -53,12 +53,6 @@ def handle_requests(socket):
             socket.send_string(reply)
             print(f"[Referencia] Enviado: {reply}")
 
-        # ── REQ: time ──────────────────────────────────────────────────────────
-        elif message.strip() == "REQ: time":
-            current_time = int(time.time() * 1000)  # milliseconds
-            reply = f"REP: {current_time}"
-            socket.send_string(reply)
-            print(f"[Referencia] Tempo enviado: {current_time}")
 
         # ── REQ: <server_name>  (register OR heartbeat) ────────────────────────
         elif message.startswith("REQ:"):
