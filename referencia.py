@@ -3,22 +3,17 @@ import threading
 import time
 import json
 
-# Port for the reference service (REQ/REP pattern with ZMQ)
 REF_PORT = 6000
+HEARTBEAT_TIMEOUT = 60
 
-# How many seconds without a heartbeat before a server is considered inactive
-HEARTBEAT_TIMEOUT = 60  # seconds
-
-# Shared state: {server_name: {"rank": int, "last_heartbeat": float}}
 servers = {}
 servers_lock = threading.Lock()
 next_rank = 1
 
 
 def remove_inactive_servers():
-    """Background thread: periodically removes servers that missed heartbeats."""
     while True:
-        time.sleep(10)  # check every 10 seconds
+        time.sleep(10)
         now = time.time()
         with servers_lock:
             inactive = [
@@ -27,22 +22,17 @@ def remove_inactive_servers():
                 if now - info["last_heartbeat"] > HEARTBEAT_TIMEOUT
             ]
             for name in inactive:
-                print(
-                    f"[Referencia] Servidor '{name}' removido por inatividade "
-                    f"(timeout={HEARTBEAT_TIMEOUT}s)"
-                )
+                print(f"[Referencia] Servidor '{name}' removido por inatividade (timeout={HEARTBEAT_TIMEOUT}s)")
                 del servers[name]
 
 
 def handle_requests(socket):
-    """Main loop: handle incoming REQ messages and send REP replies."""
     global next_rank
 
     while True:
         message = socket.recv_string()
         print(f"[Referencia] Recebido: {message}")
 
-        # ── REQ: list ──────────────────────────────────────────────────────────
         if message.strip() == "REQ: list":
             with servers_lock:
                 server_list = [
@@ -53,14 +43,11 @@ def handle_requests(socket):
             socket.send_string(reply)
             print(f"[Referencia] Enviado: {reply}")
 
-
-        # ── REQ: <server_name>  (register OR heartbeat) ────────────────────────
         elif message.startswith("REQ:"):
             server_name = message[4:].strip()
 
             with servers_lock:
                 if server_name not in servers:
-                    # New server — assign a rank
                     rank = next_rank
                     next_rank += 1
                     servers[server_name] = {
@@ -68,21 +55,16 @@ def handle_requests(socket):
                         "last_heartbeat": time.time(),
                     }
                     reply = f"REP: {rank}"
-                    print(
-                        f"[Referencia] Servidor '{server_name}' registrado com rank {rank}"
-                    )
+                    print(f"[Referencia] Servidor '{server_name}' registrado com rank {rank}")
                 else:
-                    # Existing server — heartbeat: refresh timestamp, send OK
                     servers[server_name]["last_heartbeat"] = time.time()
-                    reply = "REP: OK"
-                    print(
-                        f"[Referencia] Heartbeat de '{server_name}' recebido"
-                    )
+                    rank = servers[server_name]["rank"]
+                    reply = f"REP: {rank}"
+                    print(f"[Referencia] Heartbeat de '{server_name}' recebido (rank={rank})")
 
             socket.send_string(reply)
             print(f"[Referencia] Enviado: {reply}")
 
-        # ── Unknown message ────────────────────────────────────────────────────
         else:
             reply = "REP: ERROR unknown command"
             socket.send_string(reply)
@@ -92,7 +74,6 @@ def handle_requests(socket):
 def main():
     print(f"[Referencia] Iniciando servico de referencia na porta {REF_PORT}")
 
-    # Background thread to remove inactive servers
     cleaner = threading.Thread(target=remove_inactive_servers, daemon=True)
     cleaner.start()
 

@@ -102,5 +102,25 @@
         "username": "Carlos",
         "timestamp": 1777549720501,
         "lamport_clock": 1
+    },
+    {
+        "username": "Alice",
+        "timestamp": 1778271709234,
+        "lamport_clock": 1
+    },
+    {
+        "username": "Carlos",
+        "timestamp": 1778271993883,
+        "lamport_clock": 1
+    },
+    {
+        "username": "Carlos",
+        "timestamp": 1778272698264,
+        "lamport_clock": 1
+    },
+    {
+        "username": "Alice",
+        "timestamp": 1778273074905,
+        "lamport_clock": 1
     }
 ]

@@ -24,30 +24,42 @@ def forward(src, dst):
             if not data:
                 break
             dst.sendall(data)
-    except Exception as e:
+    except Exception:
         pass
     finally:
-        src.close()
-        dst.close()
+        try: src.close()
+        except Exception: pass
+        try: dst.close()
+        except Exception: pass
 
 def handle_client(client_socket, addr):
-    server_addr = get_next_server()
-    try:
-        backend_socket = socket.socket(socket.AF_INET, socket.SOCK_STREAM)
-        backend_socket.connect(server_addr)
-        
-        client_to_backend = threading.Thread(target=forward, args=(client_socket, backend_socket))
-        client_to_backend.daemon = True
-        backend_to_client = threading.Thread(target=forward, args=(backend_socket, client_socket))
-        backend_to_client.daemon = True
-        
-        client_to_backend.start()
-        backend_to_client.start()
-        
-        client_to_backend.join()
-        backend_to_client.join()
-    except Exception as e:
+    backend_socket = None
+
+    for _ in range(len(SERVERS)):
+        server_addr = get_next_server()
+        try:
+            candidate = socket.socket(socket.AF_INET, socket.SOCK_STREAM)
+            candidate.settimeout(2)
+            candidate.connect(server_addr)
+            candidate.settimeout(None)
+            backend_socket = candidate
+            print(f"[Broker] {addr} -> {server_addr}")
+            break
+        except Exception:
+            try: candidate.close()
+            except Exception: pass
+
+    if backend_socket is None:
+        print(f"[Broker] Nenhum servidor disponivel para {addr}")
         client_socket.close()
+        return
+
+    t1 = threading.Thread(target=forward, args=(client_socket, backend_socket), daemon=True)
+    t2 = threading.Thread(target=forward, args=(backend_socket, client_socket), daemon=True)
+    t1.start()
+    t2.start()
+    t1.join()
+    t2.join()
 
 def main():
     port = int(os.environ.get("BROKER_PORT", 8000))
@@ -56,10 +68,11 @@ def main():
     broker.setsockopt(socket.SOL_SOCKET, socket.SO_REUSEADDR, 1)
     broker.bind((host, port))
     broker.listen(10)
+    print(f"[Broker] Escutando em {host}:{port} com {len(SERVERS)} servidores")
 
     while True:
         conn, addr = broker.accept()
-        threading.Thread(target=handle_client, args=(conn, addr)).start()
+        threading.Thread(target=handle_client, args=(conn, addr), daemon=True).start()
 
 if __name__ == "__main__":
     main()
